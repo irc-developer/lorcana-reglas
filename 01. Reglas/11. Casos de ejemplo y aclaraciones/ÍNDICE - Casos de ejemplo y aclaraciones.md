@@ -1,6 +1,6 @@
 # ÍNDICE - Casos de ejemplo y aclaraciones (Carpeta 11)
 
-**Total de casos:** 264 | **Última actualización:** 28 de noviembre de 2026
+**Total de casos:** 265 | **Última actualización:** 28 de noviembre de 2026
 
 ---
 
@@ -203,7 +203,7 @@ Casos sobre palabras clave específicas de Lorcana.
 
 ---
 
-### 11.6. Interacciones Complejas (68 casos)
+### 11.6. Interacciones Complejas (69 casos)
 
 Casos que involucran múltiples cartas, combinaciones complejas y escenarios avanzados.
 
@@ -236,7 +236,7 @@ Casos que involucran múltiples cartas, combinaciones complejas y escenarios ava
 27. [[Luisa Madrigal - I Can Take It, condición Then-if y GSC|Luisa Madrigal - I Can Take It, condición Then-if y GSC.md]]
 28. [[Luisa Madrigal - I Can Take It, llega a 4 daños y no se destierra|Luisa Madrigal - I Can Take It, llega a 4 daños y no se destierra.md]]
 29. [[Luisa Madrigal - No Pressure y Casa Madrigal - Courtyard|Luisa Madrigal - No Pressure y Casa Madrigal - Courtyard.md]]
-30. [[Merida frente a Lilo y Rapunzel - infligir daño no es recibir daño|Merida frente a Lilo y Rapunzel - infligir daño no es recibir daño.md]] — Incluye Windstorm contra Lilo con dos Mérida; el disparo tras EXTRA LAYERS sigue en duda.
+30. [[Merida frente a Lilo y Rapunzel - infligir daño no es recibir daño|Merida frente a Lilo y Rapunzel - infligir daño no es recibir daño.md]]
 31. [[Modifica su fuerza mientras reta|Modifica su fuerza mientras reta.md]]
 32. [[Mor'du y Simba - enderezar al final del turno vs ready del inicio|Mor'du y Simba - enderezar al final del turno vs ready del inicio.md]]
 33. [[Mover daño no es retirar daño|Mover daño cuenta como retirar daño]]
@@ -275,6 +275,7 @@ Casos que involucran múltiples cartas, combinaciones complejas y escenarios ava
 66. [[Marie - Caught in the Act con Resist y Lilo - Bundled Up|Marie - Caught in the Act con Resist y Lilo - Bundled Up.md]] — Incluye Malicious, Mean, and Scary: poner contadores sí cumple la condición de Marie.
 67. [[Mulan - Resourceful Recruit gana 7 lore con Buzz|Mulan - Resourceful Recruit gana 7 lore con Buzz.md]]
 68. [[Gotas de tinta - dados y representación de contadores]] — Objetos permitidos por CR 1.13 y salvedad de torneo.
+69. [[Windstorm, Lilo y dos Mérida - infligir y recibir daño]] — Dos interpretaciones del evento modificado de EXTRA LAYERS, sin confirmación oficial.
 
 ---
 
@@ -394,12 +395,12 @@ Casos de reglas de torneo y correcciones aplicadas por los Lore Guides durante u
 | **11.0 Timing y Resolución** | 45 | 17.0% |
 | **11.2 Zonas y Movimientos** | 27 | 10.2% |
 | **11.3 Costes y Requisitos** | 26 | 9.8% |
-| **11.4 Habilidades** | 38 | 14.4% |
+| **11.4 Habilidades** | 38 | 14.3% |
 | **11.5 Keywords** | 24 | 9.1% |
-| **11.6 Interacciones Complejas** | 68 | 25.8% |
-| **11.7 Dudas por desarrollar** | 7 | 2.7% |
-| **11.8 Correcciones de jugadas** | 29 | 11.0% |
-| **TOTAL** | **264** | **100%** |
+| **11.6 Interacciones Complejas** | 69 | 26.0% |
+| **11.7 Dudas por desarrollar** | 7 | 2.6% |
+| **11.8 Correcciones de jugadas** | 29 | 10.9% |
+| **TOTAL** | **265** | **100%** |
 
 ---
 
@@ -408,7 +409,7 @@ Casos de reglas de torneo y correcciones aplicadas por los Lore Guides durante u
 - **Tod y retirada de daño sin chosen**: [[Tod e I'm Never Not by Your Side - elección pendiente de aclaración|I'm Never Not by Your Side: elección pendiente de aclaración]]
 
 ### Por mecánica de cartas
-- **Windstorm, Lilo y dos Mérida** — [[Merida frente a Lilo y Rapunzel - infligir daño no es recibir daño|Daño reemplazado por EXTRA LAYERS: disparo pendiente de aclaración]]
+- **Windstorm, Lilo y dos Mérida** — [[Windstorm, Lilo y dos Mérida - infligir y recibir daño|¿La acción inflige daño aunque Lilo no lo reciba? Interpretaciones no confirmadas oficialmente]]
 - **Isabela y Luisa Madrigal** — [[Mover daño no es retirar daño|Dos retiradas de daño generan dos disparos de Do No Wrong]]
 - **Stone by Day y robo de turno** — [[Enderezar un personaje|Preparar con dos cartas en la mano antes de robar la tercera]]
 - **Woody y Grandmother Willow** — [[Woody y Grandmother Willow - el coste impreso al jugar gratis|Coste impreso y descuento al jugar gratis]]
