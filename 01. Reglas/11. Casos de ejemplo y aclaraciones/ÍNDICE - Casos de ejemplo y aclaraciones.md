@@ -1,6 +1,6 @@
 # ÍNDICE - Casos de ejemplo y aclaraciones (Carpeta 11)
 
-**Total de casos:** 265 | **Última actualización:** 28 de noviembre de 2026
+**Total de casos:** 265 | **Última actualización:** 30 de noviembre de 2026
 
 ---
 
@@ -132,7 +132,7 @@ Casos sobre pago de costes, requisitos y cómo se calculan.
 Casos sobre habilidades estáticas, disparadas y sus efectos.
 
 1. [[Aplicación de múltiples efectos de reemplazo (Escudos)|Aplicación de múltiples efectos de reemplazo (Escudos).md]]
-2. [[Ariel Ethereal Voice, boost y Beyond the Horizon|Ariel Ethereal Voice, boost y Beyond the Horizon.md]] — Incluye Strike A Good Match: primero robas dos y descartas, después puedes robar con Ariel.
+2. [[Ariel Ethereal Voice, boost y Beyond the Horizon|Ariel Ethereal Voice, boost y Beyond the Horizon.md]] — Strike A Good Match se resuelve antes del robo de Ariel; Mother Knows Best sobre la propia Ariel devuelve toda la pila y no permite robar.
 3. [[Cartas que al abandonar el juego hacen cosas|Cartas que al abandonar el juego hacen cosas.md]]
 4. [[Cheshire Cat - Inexplicable y el destino del daño|Cheshire Cat - Inexplicable y el destino del daño.md]]
 5. [[Efecto de Tiana al enderezar un personaje|Efecto de Tiana al enderezar un personaje.md]]
@@ -418,6 +418,7 @@ Casos de reglas de torneo y correcciones aplicadas por los Lore Guides durante u
 - **Remember Me y Retro Evolution Device**: [[Remember Me permite jugar personajes desde la mano y el descarte|Volver a jugar al Mickey desterrado y bloquear su nombre]]
 - **Cheshire Cat - Inexplicable**: [[Cheshire Cat - Inexplicable y el destino del daño|El origen puede ser rival; el destino siempre es rival del jugador que genera el efecto]]
 - **Ariel y Strike A Good Match**: [[Ariel Ethereal Voice, boost y Beyond the Horizon|El robo adicional espera a los dos robos y al descarte de la canción]]
+- **Ariel y Mother Knows Best**: [[Ariel Ethereal Voice, boost y Beyond the Horizon|Devuelves toda la pila a la mano, pero falla la condición para robar]]
 - **Demona y Flash**: [[Takeback denegado después de una acción posterior|Corregir el desafío no devuelve automáticamente el descarte ni permite retirar a Demona]]
 - **Moana y Princesas preparadas**: [[Aclaraciones de Fabled|WE CAN FIX IT solo restringe al grupo de Princesas agotadas que prepara]]
 - **Gotas de tinta y dados**: [[Gotas de tinta - dados y representación de contadores|Representación física y separación del daño]]

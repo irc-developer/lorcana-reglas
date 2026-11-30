@@ -3864,6 +3864,20 @@
       "imagen": "https://cards.lorcast.io/card/digital/large/crd_46ca002a8945440398b20c8e4ad6b6eb.avif?1777687396",
       "obtenido": "2026-11-24",
       "estado": "resuelto"
+    },
+    "02. Listado de Cartas/Set 9 - Fabled.md#Mother Knows Best": {
+      "archivo_local": "02. Listado de Cartas/Set 9 - Fabled.md",
+      "epigrafe": "Mother Knows Best",
+      "ficha_verificada": "Mother Knows Best",
+      "nombre": "Mother Knows Best",
+      "version": null,
+      "set": "9",
+      "numero": "99",
+      "idioma": "en",
+      "id": "crd_39a0e5d019794fcd9a96be1309addb7c",
+      "imagen": "https://cards.lorcast.io/card/digital/large/crd_39a0e5d019794fcd9a96be1309addb7c.avif?1755540753",
+      "obtenido": "2026-11-30",
+      "estado": "resuelto"
     }
   }
 }
