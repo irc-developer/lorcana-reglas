@@ -4,6 +4,8 @@ Después de cantar [Remember Me](https://cards.lorcast.io/card/digital/large/crd
 
 Si canto Remember Me con [Mickey Mouse - Snowboard Ace](https://cards.lorcast.io/card/digital/large/crd_23f005944c784e158b9709de1c587d1e.avif?1770259608) y después lo destierro para activar [Retro Evolution Device](https://cards.lorcast.io/card/digital/large/crd_a7afac820f8249d9896e3cc693fe0094.avif?1770259649), ¿puedo volver a jugar esa misma carta desde el descarte con el objeto, suponiendo que aún no haya jugado un Mickey Mouse desde el descarte mediante la canción ese turno?
 
+Si tengo a [Max Goof - Karaoke Star](https://cards.lorcast.io/card/digital/large/crd_4dd1978db30c48c59bb51e42294a31ac.avif?1790278574) en juego y canto Remember Me con otros personajes, ¿puedo jugar a [Max Goof - Chart Topper](https://cards.lorcast.io/card/digital/large/crd_520397ac5c7a4811b50c9adea4f2f1c9.avif?1755540594) desde el descarte pagando Shift 4 para colocarlo encima de Karaoke Star? ¿Entra agotado aunque el personaje inferior esté preparado, o debo pagar su coste de tinta de 6?
+
 ---
 
 ## ✅ Respuesta
@@ -30,7 +32,21 @@ La prohibición de Remember Me termina con el turno. El permiso de The Horned Ki
 
 **La aclaración oficial confirma que puedes combinar Remember Me con un efecto que te permita jugar un personaje gratis.** Puedes elegir una carta legal del descarte: el coste gratuito sustituye el pago normal, pero el personaje entra agotado y su nombre queda bloqueado por Remember Me. El permiso de zona no anula otros requisitos.
 
-Resolver Remember Me durante el turno rival, si algún efecto lo permite, no concede por sí solo una acción de turno para jugar. Necesitas además un efecto que te dé una oportunidad de jugar un personaje en ese momento. En esa oportunidad el permiso de descarte sí puede utilizarse. [Notas oficiales de Hyperia City](https://disneylorcana.com/en/news/2026/10/disney-lorcana-tcg-set-release-notes-hyperia-city/), las dos preguntas sobre Remember Me.
+Resolver Remember Me durante el turno rival, si algún efecto lo permite, no concede por sí solo una acción de turno para jugar. Necesitas además un efecto que te dé una oportunidad de jugar un personaje en ese momento. En esa oportunidad el permiso de descarte sí puede utilizarse. Las dos preguntas sobre Remember Me de las notas oficiales de Hyperia City aclaran estos supuestos.
+
+---
+
+### Remember Me permite usar Shift desde el descarte
+
+**Sí: puedes pagar el coste de Shift de 4 de tinta de Max Goof - Chart Topper para jugarlo desde el descarte sobre tu Max Goof - Karaoke Star.** No estás obligado a pagar su coste de tinta de 6. Remember Me aporta el permiso de jugar desde esa zona; Shift aporta un coste alternativo y exige un personaje propio en juego llamado Max Goof. Debes poder jugar legalmente ese nombre: si ya lo habías bloqueado al jugar un Max Goof desde el descarte con la canción activa, no puedes hacer esta jugada.
+
+**Chart Topper entra agotado aunque Karaoke Star estuviera preparado y no hubiera cantado.** Remember Me modifica su entrada en juego y Shift no elimina esa condición. La regla 8.10.3 confirma que un efecto que haga entrar agotado al personaje superior se aplica aunque la carta inferior esté preparada. No entra preparado para agotarse después.
+
+Preparado/agotado y seco/secándose son estados distintos. Chart Topper conserva el estado seco o secándose de Karaoke Star según la regla 8.10.4, pero en ambos casos entra agotado por Remember Me. Si la base estaba seca, eso no basta para que el personaje superior pueda buscar lore o cantar: necesitaría además estar preparado.
+
+La jugada bloquea el nombre **Max Goof** durante el resto del turno, tanto para jugar desde la mano como desde el descarte y aunque otra versión también tenga Shift. Que Karaoke Star ya estuviera en juego no bloqueaba por sí solo el nombre.
+
+Este caso difiere de una instrucción que te diga que juegues un personaje **gratis**. Remember Me no fija el modo de pago, por lo que puedes elegir Shift; cuando otro efecto exige jugar gratis, ese coste alternativo ya está elegido y no puedes sustituirlo por Shift (CR 4.3.2.2).
 
 ---
 
@@ -48,21 +64,28 @@ SLIPPERY SLOPE se dispara una vez al salir Mickey de la zona de juego y otra vez
 
 ## 📘 Referencias
 
-- [[1.2. Regla de oro (Golden Rules)|1.2.1–1.2.2: el texto de carta puede modificar la regla general, pero impedir prevalece sobre permitir]].
-- [[4.3. Jugar una carta (Play a Card)|4.3.2–4.3.4: procedimiento, pago, entrada en juego y resolución posterior de disparos]].
-- [[5.2. Partes de una carta (Parts of a Card)|5.2.6: al comparar nombres, se ignora la versión]].
-- [[6.1. General (General)|6.1.13.4–6.1.13.5: duración de «este turno» y condición «mientras»]].
-- [[6.4. Habilidades Estáticas (Static Abilities)|6.4.1–6.4.2: habilidades estáticas procedentes de cartas en juego o efectos resueltos]].
-- [[6.7. Resolución de Cartas y Efectos (Resolving Cards and Effects)|6.7.9: las modificaciones de la entrada en juego se resuelven junto con la carta jugada]].
-- [[8.12. Cantar Juntos (Sing Together)|8.12.1–8.12.2: coste alternativo de cantar con personajes preparados cuyo coste total alcance el umbral]].
-- [[1.8. Chequeo del estado del juego (Game State Check)|1.8.1–1.8.3: comprobaciones de estado y bolsa tras completar la acción]].
+### Wiki de Lorcana
 
-- [[4.4. Usar una habilidad activada (Use an Activated Ability)|CR 4.4.3.4–4.4.5: pagar el destierro, resolver el objeto y después resolver los disparos]].
-- [[6.2. Habilidades Disparadas (Triggered Abilities)|CR 6.2.3 y 6.2.6: añadir a la bolsa los disparos independientes de jugar a Mickey y de su salida]].
-- [Comprehensive Rules 2.3.0](https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=14), CR 1.2.2 (p. 3), 4.3.2–4.3.4 (p. 13), 4.4.3.4–4.4.5 (p. 14), 5.2.6 (p. 22), 6.1.7 y 6.1.13.4–6.1.13.5 (pp. 27–29), 6.2.3 y 6.2.6 (pp. 30–31), 6.4 (p. 32), 6.7.9 (p. 37) y 8.12 (pp. 43–44).
+- [[01. Reglas/1. Principios generales/1.2. Regla de oro (Golden Rules)|Aplicar conjuntamente permisos y prohibiciones]]
+- [[01. Reglas/4. Acciones de turno (Turn Actions)/4.3. Jugar una carta (Play a Card)|Elegir el coste de una carta y aplicar sus condiciones de entrada]]
+- [[01. Reglas/5. Cartas y tipos de carta (Cards and Card types)/5.2. Partes de una carta (Parts of a Card)|Distinguir el nombre de un personaje de su versión]]
+- [[01. Reglas/6. Habilidades, efectos y resolución (abilities, effects, and resolving)/6.1. General (General)|Entender la duración de los efectos y las condiciones mientras]]
+- [[01. Reglas/6. Habilidades, efectos y resolución (abilities, effects, and resolving)/6.4. Habilidades Estáticas (Static Abilities)|Aplicar las habilidades estáticas y los efectos resueltos]]
+- [[01. Reglas/6. Habilidades, efectos y resolución (abilities, effects, and resolving)/6.7. Resolución de Cartas y Efectos (Resolving Cards and Effects)|Aplicar las modificaciones de entrada al resolver una carta]]
+- [[01. Reglas/8. Palabras clave (Keywords)/8.12. Cantar Juntos (Sing Together)|Pagar una canción entre varios personajes]]
+- [[01. Reglas/1. Principios generales/1.8. Chequeo del estado del juego (Game State Check)|Comprobar el estado del juego al terminar la acción]]
+- [[01. Reglas/4. Acciones de turno (Turn Actions)/4.4. Usar una habilidad activada (Use an Activated Ability)|Pagar el destierro de Mickey y resolver después el efecto del objeto]]
+- [[01. Reglas/6. Habilidades, efectos y resolución (abilities, effects, and resolving)/6.2. Habilidades Disparadas (Triggered Abilities)|Resolver los disparos por jugar un personaje o abandonar la zona de juego]]
+- [[01. Reglas/8. Palabras clave (Keywords)/8.10. Cambio (Shift)|Usar Shift y combinar los estados del personaje con los efectos de entrada]]
+- [[01. Reglas/11. Casos de ejemplo y aclaraciones/11.3. Costes y Requisitos/Jugar un personaje gratis no permite usar Shift|Distinguir el permiso de zona de una instrucción que fija el coste gratis]]
+
+### Fuentes oficiales
+
+- [Comprehensive Rules 2.3.0](https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf), reglas 1.2.2 (p. 3), 4.3.2–4.3.4 (p. 13), 4.4.3.4–4.4.5 (p. 14), 5.2.6 (p. 22), 6.1.7 y 6.1.13.4–6.1.13.5 (pp. 27–29), 6.2.3 y 6.2.6 (pp. 30–31), 6.4 (p. 32), 6.7.9 (p. 38), 8.10.1–8.10.5 (p. 42) y 8.12 (pp. 43–44).
+- [Notas oficiales de Hyperia City](https://disneylorcana.com/en/news/2026/10/disney-lorcana-tcg-set-release-notes-hyperia-city/), apartado Remember Me: permiso de jugar desde el descarte, entrada agotada y restricción de nombres, incluso al combinarlo con jugar gratis.
 
 ---
 
 ## 🏷️ Tags
 
-#discard #hand #singing #turn-actions #golden-rule #static-ability
+#discard #hand #singing #turn-actions #golden-rule #static-ability #shift #alternate-cost
