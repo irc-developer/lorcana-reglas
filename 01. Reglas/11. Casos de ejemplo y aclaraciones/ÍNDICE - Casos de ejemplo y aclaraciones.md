@@ -1,6 +1,6 @@
 # ÍNDICE - Casos de ejemplo y aclaraciones (Carpeta 11)
 
-**Total de casos:** 265 | **Última actualización:** 2 de diciembre de 2026
+**Total de casos:** 266 | **Última actualización:** 5 de diciembre de 2026
 
 ---
 
@@ -60,7 +60,7 @@ Casos sobre el orden de resolución, timing de efectos y secuencia de resolució
 
 ---
 
-### 11.2. Zonas y Movimientos (27 casos)
+### 11.2. Zonas y Movimientos (28 casos)
 
 Casos sobre movimiento de cartas entre zonas (mano, juego, descarte, bolsa, mazo).
 
@@ -71,26 +71,27 @@ Casos sobre movimiento de cartas entre zonas (mano, juego, descarte, bolsa, mazo
 5. [[Buscar en el mazo y cuándo barajar|Buscar en el mazo y cuándo barajar.md]]
 6. [[Carta que me impide el descarte vs carta que me indica descartar|Carta que me impide el descarte vs carta que me indica descartar.md]] — Kronk con Megara y Sign the Scroll: el descarte está impedido y quien juega la acción gana 2 lore por ese oponente.
 7. [[Cartas volviendo a tu mano cuando son desterradas|Cartas volviendo a tu mano cuando son desterradas.md]]
-8. [[Desterrar y volver a la mano desde la zona de juego|Desterrar y volver a la mano desde la zona de juego.md]]
-9. [[Elegir 0 cartas para barajar en el mazo no baraja el mazo|Elegir 0 cartas para barajar en el mazo no baraja el mazo.md]]
-10. [[Escoger robar la carta superior o no|Escoger robar la carta superior o no.md]]
-11. [[Fuente estática abandona el juego|Fuente estática abandona el juego.md]] — Incluye Flash y Madam Mim - Fox: Mim recupera Rush cuando Flash vuelve a la mano.
-12. [[Hades - Looking for a Deal sobre personaje con Boost|Hades - Looking for a Deal sobre personaje con Boost.md]]
-13. [[Héctor Rivera - Worldwide Sensation sí dispara The Torn Corner|Héctor Rivera - Worldwide Sensation sí dispara The Torn Corner.md]] — Incluye The Cold Never Bothered Me: mirar no cambia la zona de origen y cada copia genera su disparo.
-14. [[Hide Away sobre The Black Cauldron con Hades debajo|Hide Away sobre The Black Cauldron con Hades debajo.md]]
-15. [[Look What You've Done no se dispara al terminar de resolverse|Look What You've Done no se dispara al terminar de resolverse.md]] **(NUEVO: ATTACK OF THE VINE)**
-16. [[Poner una carta del mazo en tu mano no es robar ni dispara Diablo - Devoted Herald|Poner una carta del mazo en tu mano no es robar ni dispara Diablo - Devoted Herald.md]]
-17. [[Remember Me permite jugar personajes desde la mano y el descarte|Remember Me permite jugar personajes desde la mano y el descarte.md]] — The Horned King no evita la restricción de nombres; Retro Evolution Device puede volver a jugar al mismo Mickey desterrado si su nombre sigue permitido; Shift permite jugar a Max Goof - Chart Topper desde el descarte por 4, entrando agotado.
-18. [[Revelar cartas del mazo|Revelar cartas del mazo.md]]
-19. [[Sulley & Boo permite jugar las cartas que estaban boca abajo|Sulley & Boo permite jugar las cartas que estaban boca abajo.md]] **(NUEVO: ATTACK OF THE VINE)**
-20. [[The Queen - Conceited Ruler y descarte sin retorno|The Queen - Conceited Ruler y descarte sin retorno.md]]
-21. [[Tod + You Came Back y habilidades en el Bolsa|Tod + You Came Back y habilidades en el Bolsa.md]]
-22. [[Under the Sea y reordenación de pilas al mazo|Under the Sea y reordenación de pilas al mazo.md]]
-23. [[Ursula - Deal Maker solo puede elegir un personaje en juego|Ursula - Deal Maker solo puede elegir un personaje en juego.md]]
-24. [[Vanish e interacciones|Vanish e interacciones.md]] — Elegir a dos Iago ilesos con Making Magic dispara Vanish dos veces.
-25. [[Ward, funcionamiento en descarte|Ward, funcionamiento en descarte.md]]
-26. [[Diablo y el robo aparente tras un desafío|Diablo y el robo aparente tras un desafío.md]] **(DISCORD 2026)**
-27. [[Belle - Apprentice Inventor puede jugarse al desterrar The Black Cauldron]]
+8. [[Colocación del pozo de tinta, el mazo y el descarte]] — Distribución de las tres zonas, pilas únicas y requisitos de torneo.
+9. [[Desterrar y volver a la mano desde la zona de juego|Desterrar y volver a la mano desde la zona de juego.md]]
+10. [[Elegir 0 cartas para barajar en el mazo no baraja el mazo|Elegir 0 cartas para barajar en el mazo no baraja el mazo.md]]
+11. [[Escoger robar la carta superior o no|Escoger robar la carta superior o no.md]]
+12. [[Fuente estática abandona el juego|Fuente estática abandona el juego.md]] — Incluye Flash y Madam Mim - Fox: Mim recupera Rush cuando Flash vuelve a la mano.
+13. [[Hades - Looking for a Deal sobre personaje con Boost|Hades - Looking for a Deal sobre personaje con Boost.md]]
+14. [[Héctor Rivera - Worldwide Sensation sí dispara The Torn Corner|Héctor Rivera - Worldwide Sensation sí dispara The Torn Corner.md]] — Incluye The Cold Never Bothered Me: mirar no cambia la zona de origen y cada copia genera su disparo.
+15. [[Hide Away sobre The Black Cauldron con Hades debajo|Hide Away sobre The Black Cauldron con Hades debajo.md]]
+16. [[Look What You've Done no se dispara al terminar de resolverse|Look What You've Done no se dispara al terminar de resolverse.md]] **(NUEVO: ATTACK OF THE VINE)**
+17. [[Poner una carta del mazo en tu mano no es robar ni dispara Diablo - Devoted Herald|Poner una carta del mazo en tu mano no es robar ni dispara Diablo - Devoted Herald.md]]
+18. [[Remember Me permite jugar personajes desde la mano y el descarte|Remember Me permite jugar personajes desde la mano y el descarte.md]] — The Horned King no evita la restricción de nombres; Retro Evolution Device puede volver a jugar al mismo Mickey desterrado si su nombre sigue permitido; Shift permite jugar a Max Goof - Chart Topper desde el descarte por 4, entrando agotado.
+19. [[Revelar cartas del mazo|Revelar cartas del mazo.md]]
+20. [[Sulley & Boo permite jugar las cartas que estaban boca abajo|Sulley & Boo permite jugar las cartas que estaban boca abajo.md]] **(NUEVO: ATTACK OF THE VINE)**
+21. [[The Queen - Conceited Ruler y descarte sin retorno|The Queen - Conceited Ruler y descarte sin retorno.md]]
+22. [[Tod + You Came Back y habilidades en el Bolsa|Tod + You Came Back y habilidades en el Bolsa.md]]
+23. [[Under the Sea y reordenación de pilas al mazo|Under the Sea y reordenación de pilas al mazo.md]]
+24. [[Ursula - Deal Maker solo puede elegir un personaje en juego|Ursula - Deal Maker solo puede elegir un personaje en juego.md]]
+25. [[Vanish e interacciones|Vanish e interacciones.md]] — Elegir a dos Iago ilesos con Making Magic dispara Vanish dos veces.
+26. [[Ward, funcionamiento en descarte|Ward, funcionamiento en descarte.md]]
+27. [[Diablo y el robo aparente tras un desafío|Diablo y el robo aparente tras un desafío.md]] **(DISCORD 2026)**
+28. [[Belle - Apprentice Inventor puede jugarse al desterrar The Black Cauldron]]
 
 ---
 
@@ -392,15 +393,15 @@ Casos de reglas de torneo y correcciones aplicadas por los Lore Guides durante u
 
 | Categoría                        | Casos | % Total |
 | -------------------------------- | ----- | ------- |
-| **11.0 Timing y Resolución** | 45 | 17.0% |
-| **11.2 Zonas y Movimientos** | 27 | 10.2% |
+| **11.0 Timing y Resolución** | 45 | 16.9% |
+| **11.2 Zonas y Movimientos** | 28 | 10.5% |
 | **11.3 Costes y Requisitos** | 26 | 9.8% |
 | **11.4 Habilidades** | 38 | 14.3% |
-| **11.5 Keywords** | 24 | 9.1% |
-| **11.6 Interacciones Complejas** | 69 | 26.0% |
+| **11.5 Keywords** | 24 | 9.0% |
+| **11.6 Interacciones Complejas** | 69 | 25.9% |
 | **11.7 Dudas por desarrollar** | 7 | 2.6% |
 | **11.8 Correcciones de jugadas** | 29 | 10.9% |
-| **TOTAL** | **265** | **100%** |
+| **TOTAL** | **266** | **100%** |
 
 ---
 
@@ -456,6 +457,7 @@ Casos de reglas de torneo y correcciones aplicadas por los Lore Guides durante u
 - **Boost**: [[Boost olvidado al poner carta debajo en torneo]] | [[Fairy Godmother – Magical x2]] | [[Hades - Looking for a Deal sobre personaje con Boost]]
 
 ### Por concepto
+- **Colocación de tintas, mazo y descarte**: [[Colocación del pozo de tinta, el mazo y el descarte|Distribución, orientación y pilas en reglas generales y torneos]]
 - **Buscar en el mazo**: [[Buscar en el mazo y cuándo barajar|Cuándo hay que barajar y qué hacer si solo miras las cartas superiores]]
 
 - **Elegir entre coste normal y jugar gratis**: [[Pudge - jugar gratis no impide pagar tinta|Pudge permite pagar las 2 {I} aunque puedas jugarlo gratis]]
