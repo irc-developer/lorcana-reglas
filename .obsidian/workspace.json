@@ -25,12 +25,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01. Reglas/1. Principios generales/1.3. Jugadores (Players).md",
+                "file": "01. Reglas/11. Casos de ejemplo y aclaraciones/11.8. Correcciones de jugadas/Carta robada durante un rebobinado.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "1.3. Jugadores (Players)"
+              "title": "Carta robada durante un rebobinado"
             }
           }
         ],
@@ -187,6 +187,15 @@
   },
   "active": "bb3cfeb46aa2f5e4",
   "lastOpenFiles": [
+    "01. Reglas/11. Casos de ejemplo y aclaraciones/11.2. Zonas y Movimientos/Colocación del pozo de tinta, el mazo y el descarte.md",
+    "tmp-ariel-published.json",
+    "tmp-ariel-compare.json",
+    "tmp-ariel-advance-validated.json",
+    "tmp-ariel-advance-Textos.json",
+    "tmp-ariel-validation.json",
+    "tmp-ariel-publish-list.json",
+    "01. Reglas/11. Casos de ejemplo y aclaraciones/11.6. Interacciones Complejas/Windstorm, Lilo y dos Mérida - infligir y recibir daño.md",
+    "01. Reglas/1. Principios generales/1.3. Jugadores (Players).md",
     "01. Reglas/11. Casos de ejemplo y aclaraciones/11.8. Correcciones de jugadas/Judy Hopps y una carta puesta en la mano sin revelar.md",
     "01. Reglas/1. Principios generales/1.2. Regla de oro (Golden Rules).md",
     "01. Reglas/1. Principios generales/1.1. General.md",
@@ -210,19 +219,10 @@
     "04. Guia de correccion de jugadas/1. Introducción.md",
     "04. Guia de correccion de jugadas/05. Consejos generales/Triggers omitidos y 'afectar al estado de juego'.md",
     "04. Guia de correccion de jugadas/05. Consejos generales/Manipulación social y presión en torneos.md",
-    "04. Guia de correccion de jugadas/05. Consejos generales/Juego descuidado - responsabilidad del jugador.md",
-    "04. Guia de correccion de jugadas/05. Consejos generales/Evaluar si rebobinar cambia decisiones significativas.md",
-    "04. Guia de correccion de jugadas/05. Consejos generales/Causa raíz y corrección apropiada (GRE).md",
     "04. Guia de correccion de jugadas/05. Consejos generales",
     "04. Guia de correccion de jugadas/04. Conducta antideportiva",
     "04. Guia de correccion de jugadas/02. Errores de reglas",
     "04. Guia de correccion de jugadas/01. Introduccion/1.3 Conjuntos ocultos (Hidden Sets)",
-    "04. Guia de correccion de jugadas/01. Introduccion/1.2 Rebobinar una partida",
-    "04. Guia de correccion de jugadas/01. Introduccion/1.1 Acciones correctivas",
-    "04. Guia de correccion de jugadas/01. Introduccion",
-    "herramientas/consulta_lorcana/generar_texto_paginado.py",
-    "01.1.a Official English Reference – Unmodified/Rules Q&A",
-    "herramientas/publicar_obsidian/test_headless.py",
     "Documentacion Oficial/Discord/Kyle-Baymax-reemplazo.png",
     "analisis/profesora-lorcana/desarrollo/podcast/episodios/rotor-completo-2026-10-20/composer-v2/REFERENCIA-COMPOSER.png",
     "analisis/profesora-lorcana/datos/privado/evidencias/rotor-selector-2026-10-15.png",

@@ -1,13 +1,15 @@
 ---
 name: lorcana-card-verification
-description: "Usar cuando un ruling, caso o explicación dependa del texto exacto de una carta concreta. Obliga a verificar nombre y texto exacto solo en la sección 02. Listado de Cartas, usando el archivo del set correspondiente, antes de razonar."
+description: Verify exact card printings for normative work.
 ---
 
-# Verificación exacta de cartas
-
-- No cierres un ruling sobre una carta específica sin verificar antes su texto exacto en la sección `02. Listado de Cartas`, usando el archivo del set correspondiente.
-- Confirma el nombre exacto y la versión correcta de la carta antes de razonar.
-- Enlaza al lector la imagen de esa misma carta en Lorcast, usando la URL devuelta por su API o el mapa verificado `.github/planes/mapa-cartas-lorcast.json`. La ficha local sigue siendo evidencia de trabajo; no generes enlaces públicos al epígrafe del set.
-- Lee el texto completo disponible y detecta palabras críticas como `instead`, `prevent`, `when`, `whenever`, `would take` o `would be dealt`.
-- Basa la respuesta en ese texto exacto, no en una paráfrasis recordada.
-- Si la carta o su texto no pueden verificarse dentro del alcance permitido, detente y pide al usuario el dato exacto o una ampliación explícita del alcance.
+Read the exact full name, subtitle, set/printing and complete text in the relevant
+`02. Listado de Cartas/` set file before deciding. Index/catalog matches are discovery,
+not permission to choose an ambiguous first hit. Check words such as `instead`,
+`prevent`, `when`, `whenever`, `would take` and `would be dealt` in the full context.
+Use the engine's query-lorcana protocol to compare official identities and effective
+errata; printed corpus text cannot override an official correction. Do not invent
+wording from memory. If exact identity/text remains unavailable after authorized
+recovery, request the minimal missing detail or scope and leave dependent claims
+unresolved. Reader links use the verified image of that exact card in Lorcast via
+the link guide; local set headings are not public catalog destinations.

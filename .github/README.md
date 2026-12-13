@@ -1,27 +1,24 @@
-# Customizaciones de Copilot del workspace
+# Customizaciones del workspace
 
-Este directorio concentra las customizaciones versionadas del repositorio.
+[AGENTS.md](../AGENTS.md) es la entrada principal. El agente selecciona modo y
+skills y conserva la responsabilidad de validar y completar la petición.
 
-## Estructura
+- `copilot-instructions.md`: adaptador a AGENTS, sin segundo contrato.
+- `skills/`: ocho implementaciones mantenidas; sus entradas `.agents/skills/`
+  son adaptadores de descubrimiento para Codex, no copias de procedimientos.
+- `instructions/`: convenciones por tarea o patrón; timing/robos orientan qué
+  verificar con evidencia vigente, sin constituir una autoridad normativa.
+- `agents/lorcana-ruling.agent.md`: compatibilidad hacia el modo/workflow principal;
+  no aporta una evaluación independiente.
+- `prompts/`: archivo de prompts retirados, no activación operativa.
+- `planes/`: registros y planes fechados; no políticas actuales por su mera presencia.
 
-- `instructions/`: instrucciones específicas cargables bajo demanda o por patrón.
-- `skills/`: flujos especializados reutilizables e invocables.
-- `prompts/`: reservado para prompts reutilizables de una sola tarea.
-- `agents/`: reservado para agentes personalizados cuando exista un flujo que lo justifique.
+La transacción editorial obligatoria vive solo en
+[lorcana-ruling-workflow](skills/lorcana-ruling-workflow/SKILL.md). La investigación
+normativa y recuperación se mantienen en `query-lorcana` del motor mediante
+[la integración](lorcana-rules-engine.md). Los datos privados permanecen fuera de
+la bóveda, con sus contratos y rutas existentes.
 
-## Estado actual
-
-- El contrato siempre activo para rulings vive en `copilot-instructions.md`.
-- El ciclo obligatorio completo vive en `skills/lorcana-ruling-workflow/SKILL.md`.
-- Las instrucciones activas de Lorcana viven en `instructions/` y están troceadas por responsabilidad.
-- El agente `.github/agents/lorcana-ruling.agent.md` ejecuta ese ciclo antes de responder.
-- La skill activa de preguntas de Lorcana vive en `skills/lorcana-consulta-rapida/`; `AGENTS.md` selecciona su modo. La copia antigua bajo `.agents/skills/` se conserva como histórica por estar en un área protegida.
-- La recuperación, el glosario y la preparación editorial usan el proyecto independiente `lorcana-rules-engine` mediante CLI. La wiki mantiene los estándares editoriales y la publicación; véase [la integración y su matriz de capacidades](lorcana-rules-engine.md).
-- [Premisas agente IA Lorcana](../Premisas%20agente%20IA%20Lorcana.md) queda como referencia extensa de criterio.
-- [Arquitectura de Skills - Agente Lorcana](../Arquitectura%20de%20Skills%20-%20Agente%20Lorcana.md) queda como documento de diseño, no como agente activo.
-
-## Criterio de organización
-
-- Lo específico de Lorcana y de este repositorio debe vivir aquí.
-- Lo genérico y reutilizable entre proyectos puede seguir viviendo en skills o prompts del perfil de usuario.
-- No se duplican las fases obligatorias del ruling en otros agentes o skills; las piezas adicionales deben ser conocimiento técnico reutilizable.
+Véase [la arquitectura vigente](../Arquitectura%20de%20Skills%20-%20Agente%20Lorcana.md)
+para catálogo, modos, independencia y límites. Las premisas históricas no gobiernan
+el trabajo. No es necesario cargar este índice completo en cada consulta.

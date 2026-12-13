@@ -1,14 +1,10 @@
 ---
 name: profesora-lorcana
-description: Enseña Disney Lorcana a partir de diagnósticos y revisiones trazables, con ejercicios y seguimiento privado. Para aprender de partidas revisadas; no sustituye el análisis independiente ni resuelve por sí sola dudas normativas.
+description: Teach Lorcana from traceable diagnoses and independent reviews, with private exercises and calibrated progress.
 ---
 
-# Profesora de Lorcana
-
-Esta entrada activa la implementación del repositorio, actualmente en fase piloto.
-Desde la raíz de `lorcana-reglas`, lee y aplica `.github/skills/profesora-lorcana/SKILL.md`.
-Esa es la fuente mantenida de las instrucciones; resuelve sus referencias relativas desde su propia carpeta.
-Si no puedes leerla, informa de la dependencia ausente antes de enseñar conclusiones.
-
-La coordinación y las fronteras de integración siguen `../lorcana-trabajo/analisis/profesora-lorcana/INTEGRACION-AGENTES.md`.
-La memoria y las partidas personales quedan fuera de esta entrada. No crea conversaciones ni publica datos.
+Read and apply [the maintained implementation](../../../.github/skills/profesora-lorcana/SKILL.md)
+after repository AGENTS.md. Resolve its references from its own directory. This is
+a discovery adapter, not another implementation or a historical copy. If the
+implementation is unavailable, report the missing dependency; do not invent its
+workflow or permissions. Preserve the caller's mode and explicit restrictions.

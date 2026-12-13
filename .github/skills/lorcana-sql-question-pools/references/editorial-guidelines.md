@@ -77,7 +77,7 @@ Reglas:
 
 - Cada vínculo debe resolver `ReglaId` por `NumeroOficial` y `VersionReglamentoId`.
 - `VersionReglamentoId` debe resolverse por `VersionesReglamento.Codigo`.
-- Código por defecto ya verificado para seed manual de reglas: `2.1.0`.
+- Resolver la edición efectiva solicitada y confirmar el código correspondiente en la base destino. `2.1.0` es un ejemplo histórico, no un valor vigente por defecto.
 - Proteger duplicados con `WHERE NOT EXISTS` por `PreguntaId` + `ReglaId`.
 
 Convención editorial:
@@ -115,7 +115,7 @@ Por tanto:
 - Cada pregunta tiene todas sus opciones.
 - Cada pregunta tiene al menos un vínculo en `PreguntaReglas`.
 - No se han inventado claves de catálogo.
-- `VersionesReglamento.Codigo` es `2.1.0` salvo instrucción distinta.
+- `VersionesReglamento.Codigo` coincide con la edición investigada y con el código verificado de la base destino; no se hereda de un ejemplo histórico.
 - El literal de `TipoVinculo` está confirmado.
 - Todas las cláusulas `WHERE NOT EXISTS` usan la misma clave de deduplicación que la plantilla.
 

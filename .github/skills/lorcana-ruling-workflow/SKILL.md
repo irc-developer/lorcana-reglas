@@ -1,63 +1,154 @@
 ---
 name: lorcana-ruling-workflow
-description: "Resuelve y documenta una duda de Disney Lorcana, valida artículos e índices, sube el commit y publica solo los archivos de esa duda en Obsidian Publish antes de responder."
-argument-hint: "Describe la duda o interacción de Lorcana que debe resolverse y documentarse."
-user-invocable: true
+description: Complete a Disney Lorcana ruling and its mandatory editorial transaction, including validated staging, canonical article, indexes and authorized selective publication.
 ---
 
-# Workflow unificado de rulings de Lorcana
+# Unified ruling transaction
 
-## Contrato
+## Contract and permissions
 
-Un ruling, su artículo, los índices afectados, la fecha visible de `Empecemos.md`, el commit y `push` y la publicación de esos archivos en Obsidian Publish forman una sola transacción editorial. La tarea no está terminada si solo existe una respuesta de chat, si los cambios documentados siguen únicamente en local o si falta su publicación en el sitio.
+Input: a `documenta:` request or ordinary rules question selected by AGENTS and
+lorcana-consulta-rapida, with confirmed facts, date and scope. Output: supported
+ruling, reviewed canonical article, synchronized companion files and verified
+remote results or precise pending stages. Research, article, indexes, homepage,
+validation, scoped engine snapshot/index synchronization, commit/push and
+selective Publish are one mandatory transaction owned
+by the main agent. Do not select its mandatory steps as optional separate skills.
 
-El usuario ha autorizado crear y subir ese commit y publicar en Obsidian cada duda documentada con cambios, tanto con `documenta:` como con una pregunta ordinaria que active este workflow. La publicación solo puede subir o actualizar los archivos documentados en esa transacción; no otros pendientes de la bóveda. No solicites otra confirmación para esos pasos; una instrucción posterior del usuario de no subir o publicar cambios prevalece. `consulta:` sigue siendo solo lectura: no crea commits, hace `push` ni publica.
+Iván has standing authorization for the scoped editorial commit, push and selective
+Obsidian Publish when a documented ruling changes files. Do not ask again. Later
+restrictions prevail: a local-only instruction permits local work but prohibits
+the restricted remote steps; `consulta:` or explicit no-edit requests are read-only.
+An architecture task or audit never activates this transaction by itself. Uncertain
+evidence or a missing automatic skill selection is not a technical edit blocker.
+Never publish other pending vault changes, prior unrelated commits or private data.
+The authorized editorial transaction includes synchronization of its exact wiki
+paths into the engine snapshot/index, without a second maintenance request.
+Local-only work still completes this derived local stage unless expressly
+restricted. It grants no engine Git or publication authorization.
 
-Solo se permite omitir las ediciones cuando el usuario pide explícitamente no modificar el repositorio o cuando una comprobación demuestra que editar es técnicamente imposible. La incertidumbre normativa, la falta de activación automática de otra instrucción o una ubicación incómoda no son bloqueos.
+## Required references
 
-## Fuentes y guías de apoyo
+Resolve the engine through [integration](../../lorcana-rules-engine.md) and load
+its query-lorcana and author-lorcana-articles skills. Research uses the engine's
+single protocol and recovery; the wiki owns its canonical article and conventions.
+Use [source scope](../../instructions/lorcana-scope.instructions.md),
+[clarification](../../instructions/lorcana-question-clarification.instructions.md),
+[card verification](../../instructions/lorcana-card-verification.instructions.md),
+[deduplication](../../instructions/lorcana-case-dedup.instructions.md),
+[case writing](../../instructions/lorcana-case-writing.instructions.md),
+[tags](../../instructions/lorcana-case-tags.instructions.md),
+[Obsidian links](../../instructions/lorcana-obsidian-links.instructions.md) and
+[file hygiene](../../instructions/lorcana-file-hygiene.instructions.md) for the
+steps they govern. Load timing/draw references when relevant. These are required
+supporting procedures, not alternative workflows. At local closure, read and
+execute [the mandatory snapshot/index handoff](references/editorial-sync.md);
+its execution is required by this workflow, not an optional skill selection.
 
-- Recuperación, citas, glosario, artículos relacionados y borradores: proyecto independiente `lorcana-rules-engine`. Sigue `.github/lorcana-rules-engine.md` y carga la skill del motor pertinente; la wiki conserva la interpretación normativa, el artículo canónico, los índices y la publicación. No uses MCP ni la CLI anterior. Una avería o resultado insuficiente del motor no bloquea el ruling ni la edición: aplica el protocolo de recuperación obligatoria de `.github/instructions/lorcana-scope.instructions.md`, incluida la inspección directa de documentos canónicos locales accesibles. Registra por separado el defecto técnico y no modifiques el motor sin autorización explícita.
-- Reglas primarias: original inglés seleccionado por `Documentacion Oficial/README.md` y `01.1.a Official English Reference – Unmodified/00. Fuente actual.md`. Consulta el texto mediante `lorcana-rules-engine` o su extracción Markdown paginada registrada.
-- Localización y documentación en castellano: `01. Reglas/`.
-- Texto exacto de cartas: archivo de set correspondiente dentro de `02. Listado de Cartas/`.
-- Artículos: `01. Reglas/11. Casos de ejemplo y aclaraciones/`.
-- Índice manual principal: `01. Reglas/11. Casos de ejemplo y aclaraciones/ÍNDICE - Casos de ejemplo y aclaraciones.md`.
-- Plantilla vigente: `01. Reglas/11. Casos de ejemplo y aclaraciones/Plantilla - Caso de ejemplo y aclaración.md`.
+## Mandatory ordered execution
 
-Aplica directamente, cuando corresponda, las guías reutilizables de [alcance](../../instructions/lorcana-scope.instructions.md), [aclaración](../../instructions/lorcana-question-clarification.instructions.md), [verificación de cartas](../../instructions/lorcana-card-verification.instructions.md), [deduplicación](../../instructions/lorcana-case-dedup.instructions.md), [formato de casos](../../instructions/lorcana-case-writing.instructions.md), [tags](../../instructions/lorcana-case-tags.instructions.md), [enlaces Obsidian](../../instructions/lorcana-obsidian-links.instructions.md) e [higiene Markdown](../../instructions/lorcana-file-hygiene.instructions.md). Estas guías afinan pasos concretos; ninguna sustituye este flujo.
+1. Establish the exact question, cards/printings, initial state, choices, resources,
+   event sequence, format and date. Inspect Git before edits and keep an explicit
+   transaction path list. Ask only for a critical missing fact that changes the result.
+2. Execute the engine's query-lorcana research protocol, including premise checks,
+   full official passages, applicable errata/clarifications, counterevidence and
+   sufficiency. Use the selected English original and its registered extraction;
+   find the equivalent Spanish rule note. Do not substitute wiki cases for official
+   authority. Direct canonical-source recovery can resolve a ruling while a failed
+   deterministic editorial gate remains explicitly pending.
+3. Verify full exact card text in `02. Listado de Cartas/` set records, cross-check
+   engine identities and effective official errata. For readers use the exact
+   Lorcast `image_uris.digital.large` URL from its API or verified map, including
+   update parameter; do not construct URLs or link public set-record headings.
+4. Establish the technical ruling, ordered events, triggers, bag and game state
+   checks where applicable. Keep exact supporting references for decisive claims;
+   unresolved decisive evidence cannot become a settled ruling or ready article.
+5. Discover duplicates using `wiki existing`, `wiki related`, `cases search` and
+   `wiki discover`, plus the whole section 11, likely subfolder and manual index.
+   Search cards, mechanics, concepts, tags and normative outcome in both languages.
+   Read candidates completely; lack of an automated match does not prove uniqueness.
+6. Revise the best canonical article for the same interaction/concept. Create a
+   new case only for a material conceptual difference. Consolidate overlapping
+   material in its canonical destination rather than adding another duplicate.
+7. Stage through the engine's author-lorcana-articles and `article stage` under
+   engine `staging/`, with adjacent exact evidence and discovery/publication checks.
+   Follow the live case template in `01. Reglas/11. Casos de ejemplo y aclaraciones/`:
+   question, answer, references and tags, without YAML frontmatter. Integrate
+   confirmed facts. Add examples/sequences only when they clarify a distinct issue.
+   Keep research logs, hashes, screenshots and technical incidents out of public prose.
+8. Perform semantic and editorial review against full evidence: claims, scope,
+   sequence, cards, terminology, Spanish, tags, links and contradictions. Use an
+   isolated reviewer when available and beneficial; otherwise perform a dedicated
+   pass and label it accurately, never as independent. Record `investigated`,
+   `validated`, `reviewed`, `ready` using the engine; run `article validate` and
+   `article export`. Changed text/evidence requires renewed investigation/review.
+   Integrate only the reviewed exported bytes in the verified canonical wiki path;
+   the authorized local handoff can use save-lorcana-articles. If the live original
+   changed since staging, reconcile and review again, never overwrite blindly.
+9. Synchronize every affected manual index, especially section 11's
+   `ÍNDICE - Casos de ejemplo y aclaraciones.md`: exact unique destination, ordering,
+   numbering, subsection/total counts, statistics, thematic references and date.
+   Compare entries to actual files. Validate tags against `Registro de Tags - Master List.md`;
+   add necessary new tags in the same transaction, preserving ordering/counts.
+10. For a new/materially changed article update the existing visible line in
+    `Empecemos.md` to the actual local date, `*Última actualización dd/mm/aa*`.
+    Do not fabricate a change when already current or no article changed materially.
+11. Validate the entire transaction: scoped diff, article versus ruling, live
+    template/no frontmatter, tag registry, exact internal note destinations, official
+    sources and evidence, unique index entries/counts/dates, homepage date,
+    Markdown/UTF-8 and absence of unrelated edits. Run existing relevant validators.
+    Engine mechanical checks complement, never replace, semantic review.
+    **Before step 12 or local completion**, execute the mandatory
+    [snapshot/index handoff](references/editorial-sync.md) for the exact final
+    article and companion paths. Review its plan and apply it through the
+    engine tool; require a verified `synchronized` or `unchanged` receipt
+    with `content_verified: true`, including canonical records and FTS checks.
+    Check the original official evidence is unchanged, current scoped wiki
+    records resolve and the index matches its manifest. Do not silently include
+    unrelated edits. A failure leaves synchronization pending and blocks
+    transaction completion and remote stages; preserve the local article.
+    Keep backups/receipts under engine staging, outside the wiki commit/Publish
+    selection and outside already reviewed evidence. Do not rerun export or
+    rewrite its historical proof merely because the snapshot advanced.
+12. Inspect Git status and branch remote. Commit only this transaction's files and
+    hunks; preserve pre-existing changes even in companion files. Push to its
+    unambiguous configured remote and verify that it contains the commit. No force
+    push or unrelated previous commits. On authentication, conflict or destination
+    failure preserve local work and exact error; do not claim remote completion.
+13. Use [selective Publish](../../../herramientas/publicar_obsidian/README.md) with
+    the pushed commit hash and one explicit `--archivo` per changed authorized path
+    in that commit: articles, relevant indexes, homepage/tag registry only. If a
+    file contains previous unrelated edits, isolate transaction content before
+    publishing the whole file. Review the plan, run `--comprobar`, then `--aplicar`.
+    The tool verifies commit/content/vault and calls `publish:add path=...`.
+    Never use `publish:add changed`, global upload, deletion or mass synchronization;
+    never expand scope through links or global pending state. Confirm selected
+    paths are no longer pending and open each article's canonical public URL to
+    verify its actual content. Retain the report and exact published/pending paths
+    on partial failure; an HTTP response or guessed URL is insufficient.
+14. Respond in Spanish with the concise ruling and necessary sequence/references,
+    each created/updated/verified canonical path, verified pushed commit hash/link
+    and article public URL when applicable. Explicitly identify restrictions or
+    verified blockers and their pending stages, including snapshot/index sync.
+    Never invent completion evidence.
 
-## Flujo obligatorio y ordenado
+## Recovery and completion
 
-1. **Determinar la pregunta exacta y el estado inicial.** Reconstruye cartas, versiones, estado de mesa, elecciones y secuencia. Registra el estado de Git antes de editar y conserva una lista explícita de los archivos de esta duda. Si un dato crítico admite resultados distintos, pide solo la aclaración mínima antes de continuar.
-2. **Identificar y priorizar fuentes oficiales.** Recupera primero el texto inglés mediante la CLI del motor o la extracción paginada y después la localización castellana equivalente. Usa la skill `query-lorcana` del motor para seleccionar, ampliar y validar las citas. Abre el original cuando se necesite comprobar la presentación visual, una discrepancia de extracción o una versión. Los casos existentes sirven para localizar o comparar, nunca para prevalecer sobre la regla primaria.
-3. **Verificar el texto de cartas cuando sea relevante.** Confirma nombre, versión y texto completo en el archivo de set de `02. Listado de Cartas/`, conservado como corpus local, y contrástalo con las cartas y erratas del motor según la guía de verificación. Para el lector, prepara enlaces Markdown a la imagen exacta de Lorcast, obtenida de `image_uris.digital.large` o del mapa verificado `.github/planes/mapa-cartas-lorcast.json`, según la guía de enlaces. No uses carpetas legacy ni inventes texto ausente o URL.
-4. **Producir el ruling técnico.** Determina veredicto, fundamento, orden de eventos, disparos, bolsa y GSC aplicables. Conserva las referencias exactas que sostienen cada conclusión.
-5. **Buscar artículos duplicados o solapados.** Usa `wiki existing`, `wiki related` y `cases search` del motor para descubrir candidatos. Busca también en toda la sección 11 por nombres de cartas, mecánicas, conceptos, tags y conclusión normativa; revisa la subcarpeta probable y el índice manual. Lee el artículo completo antes de decidir si existe un canónico.
-6. **Decidir crear o actualizar.** Actualiza el artículo canónico si ya cubre la misma interacción o concepto. Crea uno nuevo solo cuando la diferencia conceptual sea material. Si varios se solapan, elige el mejor canónico, integra allí lo útil y evita otro duplicado.
-7. **Escribir y preparar el artículo.** Prepara el borrador en `lorcana-rules-engine/staging/` mediante `article stage` y registra la evidencia normativa exacta. Sigue la plantilla vigente y la guía de escritura de la wiki; `article validate` del motor complementa la revisión editorial, no la sustituye. La duda debe contener los hechos confirmados y coincidir con el ruling. Presenta solo la respuesta, explicación y referencias suficientes. No vuelques el relato de investigación, verificaciones fechadas, capturas ni incidencias técnicas. Añade ejemplos o secuencias solo cuando aporten algo distinto.
-8. **Revisar y exportar.** Haz una revisión independiente del texto, las fuentes completas, las afirmaciones, las cartas, el orden de eventos, la terminología, el español, los tags y los enlaces. Registra los estados `investigated`, `validated`, `reviewed` y `ready` en el motor, y usa `article export`. Integra el Markdown exportado en la ruta canónica de la wiki solo después de validar las convenciones de esa bóveda. Revisa el nombre, los headings, ejemplos, ortografía, gramática, UTF-8 y formato. Elimina repeticiones sin perder condiciones críticas, excepciones ni advertencias materiales. La plantilla de casos no usa frontmatter: conserva su ausencia.
-9. **Actualizar todos los índices afectados.** Para cada índice manual, añade, corrige o elimina el enlace exacto; conserva el orden; renumera; actualiza contadores de subsección, total, estadísticas, búsquedas temáticas y fecha del índice cuando existan. Compara las entradas con los archivos reales.
-10. **Actualizar `Empecemos.md`.** Si el artículo se creó o cambió materialmente, sustituye la fecha visible por la fecha real del entorno usando el formato existente `*Última actualización dd/mm/aa*`. Si ya coincide, no hagas un cambio artificial. No cambies la fecha en tareas sin modificación material de un artículo de ruling.
-11. **Validar la transacción completa.** Inspecciona el diff y comprueba: artículo frente al ruling; plantilla/frontmatter; tags y registro maestro; destinos de enlaces; fuentes citadas; presencia única en índices; contadores; fecha del índice; fecha de `Empecemos.md`; Markdown/YAML; y ausencia de cambios ajenos. Ejecuta los validadores existentes si los hay.
-12. **Crear el commit y subirlo al remoto.** Tras validar, revisa el estado de Git y el remoto configurado de la rama. Incluye solo los archivos y cambios de esta transacción editorial; conserva cambios previos ajenos y no los añadas al commit. Crea un commit con un mensaje descriptivo de la duda y haz `push` a la rama remota correspondiente del repositorio. Comprueba que el remoto contiene el commit. No uses `push --force` ni publiques commits previos ajenos sin autorización. Si la rama no tiene un destino remoto inequívoco, la autenticación falla o hay un rechazo/conflicto, conserva el trabajo local, registra el error concreto y declara la publicación pendiente; no afirmes que se completó.
-13. **Publicar solo esta duda en Obsidian Publish.** Usa la [herramienta de publicación selectiva](../../../herramientas/publicar_obsidian/README.md) con el hash del commit subido y un `--archivo` por ruta de la lista de esta transacción. Incluye solo los artículos y los índices, portada o registro de tags que realmente cambiaron para esta duda y que formen parte de ese commit. No publiques configuraciones, herramientas, fuentes consultadas ni otros pendientes; tampoco amplíes la selección por enlaces o por el estado global de Publish. Si un archivo comparte cambios previos ajenos, aísla el contenido de la duda antes de publicarlo; subir el archivo completo también expondría esos cambios. Primero prepara y revisa el plan y usa `--comprobar`; después ejecuta `--aplicar`. La herramienta comprueba el commit, los contenidos y la bóveda y llama a `publish:add path=...` por cada ruta. Nunca uses `publish:add changed`, publicación global, borrados ni sincronización masiva. Comprueba que las rutas seleccionadas no siguen pendientes y abre el enlace público de cada artículo para verificar el contenido. Si falla, conserva el commit y el informe parcial e indica las rutas publicadas y las pendientes; no lo presentes como publicación completa.
-14. **Preparar la respuesta final.** Solo después de editar, validar, subir el commit y publicar la selección, responde con el ruling breve, su secuencia o fundamento necesario, la ruta de cada artículo creado o actualizado, el enlace o hash del commit subido y el enlace público de los artículos. Para un artículo verificado sin cambios, devuelve su ruta sin fabricar un commit vacío ni publicar pendientes antiguos. Si existe un bloqueo verificado, indica exactamente qué paso quedó pendiente.
+The engine owns retrieval recovery. A Git/Publish failure limits that stage and
+does not invalidate independent research/drafts. Preserve reviewed work and the
+exact transaction selection for resumption. Do not mark missing evidence as a
+technical publication failure or reset staging merely to bypass a gate.
 
-## Excepciones
+If Iván requests local-only work, complete authorized edits, validations and
+scoped snapshot/index synchronization, then omit
+only restricted remote stages and report local completion and pending effects.
+If editing is explicitly prohibited, resolve with sufficient evidence without files.
+For a verified technical blocker record the failing check/error and precise stage;
+continue unaffected work and report an incomplete transaction.
 
-### Petición explícita de mantener el trabajo en local
-
-Si el usuario pide no crear commits, no subir a Git o no publicar, completa las ediciones y validaciones autorizadas y conserva la selección de archivos para retomarla. Omite los pasos restringidos y deja constancia de lo pendiente; la instrucción sigue vigente hasta que el usuario la cambie. No interpretes esa restricción como una petición de no editar. En la respuesta final informa del resultado local sin fabricar un hash ni un enlace publicado.
-
-### Petición explícita de no editar
-
-Resuelve con las mejores fuentes disponibles, no modifiques archivos e indica brevemente que se omitió la documentación porque el usuario lo pidió expresamente.
-
-### Bloqueo técnico verificado
-
-Intenta y registra una comprobación concreta del impedimento. Aun así ofrece el mejor ruling sustentado posible e identifica exactamente el bloqueo y qué artículo, índice, fecha, commit, `push` o publicación en Obsidian no pudo completarse. Si el commit existe, conserva e informa su hash para reanudar los pasos pendientes; si Publish falló parcialmente, conserva también la selección y el informe de rutas. No afirmes que la transacción se completó.
-
-## Criterio de cierre
-
-No cierres mientras artículo, índices y fecha estén desincronizados o los cambios de esta transacción sigan sin commit, `push` y publicación selectiva en Obsidian, salvo instrucción posterior del usuario o bloqueo técnico verificado. Si el artículo existente ya era completo y correcto y la transacción no requiere ningún cambio, no lo edites artificialmente, crees un commit vacío ni publiques otros pendientes: devuelve su ruta y deja constancia interna de que se verificaron duplicado, índice y fecha.
+Close only after all applicable gates pass, or with the precise explicit restriction
+or verified blocker. If the canonical article is already correct and complete,
+verify deduplication, indexes, relevant date and snapshot/index consistency
+without rewriting unchanged engine artifacts or making artificial edits, empty
+commits or publishing older pending changes. An instruction workflow is not an
+atomic distributed transaction: partial failures must remain visible.

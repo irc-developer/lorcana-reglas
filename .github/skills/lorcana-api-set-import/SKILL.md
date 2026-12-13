@@ -1,95 +1,38 @@
 ---
 name: lorcana-api-set-import
-description: 'Recupera un set nuevo de lorcana-api y lo convierte en un articulo de la seccion 2 siguiendo el patron del repositorio. Usar cuando el usuario pida traer el set 12, importar un set futuro desde lorcana-api, crear un articulo nuevo con cartas de un set o comprobar si un set ya existe en la API.'
-argument-hint: 'Indica el numero del set objetivo y si quieres solo verificar disponibilidad o crear el articulo nuevo en 02. Listado de Cartas.'
-user-invocable: true
+description: Check a requested set in lorcana-api or import its complete card records into the local verification corpus; never use community data as normative authority.
 ---
 
-# Lorcana API Set Import
+# Lorcana API set import
 
-## Cuando usar
+Input: exact set number and check/import scope. Output: observed availability or a
+complete local set article matching existing records, with source/count checks.
+Read AGENTS first. Availability checks are read-only; importing requires the
+requested write scope, never a rules question or consulta. This skill maintains
+community card records, not the engine manifest/index or official text authority.
 
-Usa esta skill cuando el usuario pida cualquiera de estos trabajos:
+1. Check `https://api.lorcana-api.com/sets/all` for the actual `Set_Num`; never infer
+   existence from `/cards`. Retain `Name`, `Set_ID`, `Set_Num`, `Cards`. If absent,
+   stop with the observed result; do not invent a set/article. `displayonly` may
+   reduce availability output, never omit fields needed for final records.
+2. Fetch `https://api.lorcana-api.com/cards/fetch?search=Set_Num=<number>&pagesize=500`;
+   `search=Set_ID=<code>` is the alternative exact filter. Compare returned count
+   with `Cards`; paginate until complete. Network/coverage failures leave import
+   pending, never silently write a partial set as complete.
+3. Sort by `Card_Num`, follow the current `02. Listado de Cartas/` set pattern and
+   create the requested new article without overwriting existing canonical work.
+   Use set heading, one `##` per card, cost/type/color/inkability/rarity, character
+   strength/willpower/lore only as applicable, set/image, ability block when
+   `Body_Text` exists and `---` separators. Preserve readable multiline body/flavor.
+   Useful fields also include `Name`, `Cost`, `Type`, `Color`, `Inkable`, `Rarity`,
+   `Strength`, `Willpower`, `Lore`, `Flavor_Text`, `Image`, `Set_Name` and `Set_ID`.
+4. Inspect Git/unrelated edits, validate counts and visual Markdown against the live
+   pattern. Review `Empecemos.md` under the import's existing date convention,
+   preserving its actual `*Última actualización dd/mm/aa*` spelling and format.
+   Report observed source/counts, changed paths and unresolved issues.
 
-- Traer el set 12 cuando aparezca en lorcana-api.
-- Verificar si un set nuevo ya esta disponible en la API.
-- Crear un articulo nuevo en la seccion 2 con las cartas de un set.
-- Importar un set futuro desde lorcana-api sin repetir la investigacion.
-
-## Objetivo
-
-Resolver de forma corta y verificable dos pasos:
-
-1. Confirmar si el set existe realmente en lorcana-api.
-2. Si existe, descargar sus cartas y transformarlas en un articulo nuevo dentro de 02. Listado de Cartas siguiendo el patron del repo.
-
-## Reglas operativas
-
-1. Confirmar siempre la existencia del set desde https://api.lorcana-api.com/sets/all; no inferirla desde /cards.
-2. Si /sets/all no contiene el Set_Num pedido, detenerse y no inventar cartas ni articulo.
-3. Guardar del set al menos Name, Set_ID, Set_Num y Cards.
-4. Para descargar cartas, preferir https://api.lorcana-api.com/cards/fetch?search=Set_Num=<numero>.
-5. El filtro por Set_ID tambien funciona y sirve de respaldo: https://api.lorcana-api.com/cards/fetch?search=Set_ID=<codigo>.
-6. En la comprobacion rapida puede usarse displayonly para reducir ruido.
-7. En la descarga final del set no usar displayonly si hace falta generar el articulo completo.
-8. Comparar el numero de cartas recibidas con el campo Cards del set. Si no coincide, paginar antes de redactar.
-9. El artículo debe seguir el patrón de los archivos de set de ../../02. Listado de Cartas, por ejemplo ../../02. Listado de Cartas/Set 12 - Wilds Unknown.md; si se crea como archivo independiente, también el de ../../02. Listado de Cartas/Illumineer's Quest - Palace Heist.md.
-10. Crear un articulo nuevo dentro de 02. Listado de Cartas salvo instruccion distinta del usuario.
-11. Si se modifica cualquier archivo del repo, revisar Empecemos.md y mantener el formato exacto de la fecha: *Ultima actualizacion dd/mm/aa*.
-
-## Procedimiento
-
-1. Consultar https://api.lorcana-api.com/sets/all?displayonly=Name;Set_ID;Set_Num;Cards y localizar el Set_Num pedido.
-2. Si existe, guardar Name, Set_ID y Cards esperadas.
-3. Descargar las cartas con https://api.lorcana-api.com/cards/fetch?search=Set_Num=<numero>&pagesize=500.
-4. Si conviene validar el codigo corto o el filtro anterior falla, usar https://api.lorcana-api.com/cards/fetch?search=Set_ID=<codigo>&pagesize=500.
-5. Verificar que el total recibido coincide con Cards del paso 2. Si no coincide, repetir con paginacion.
-6. Ordenar las cartas por Card_Num.
-7. Redactar un articulo nuevo en 02. Listado de Cartas con:
-   - encabezado del set
-   - una seccion ## por carta
-   - linea de coste, tipo, color, tinta y rareza
-   - linea de fuerza, voluntad y lore solo en personajes
-   - linea de set e imagen
-   - bloque de habilidades cuando haya Body_Text
-   - separador ---
-8. Mantener saltos de linea legibles cuando Body_Text o Flavor_Text traigan varias lineas.
-9. Validar visualmente que el articulo respeta el patron existente antes de cerrar.
-
-## Receta minima ya validada
-
-- Comprobacion del set: https://api.lorcana-api.com/sets/all
-- Filtro funcional por numero: https://api.lorcana-api.com/cards/fetch?search=Set_Num=11&pagesize=5
-- Filtro funcional por codigo: https://api.lorcana-api.com/cards/fetch?search=Set_ID=WIN&pagesize=5
-- Sintaxis de busqueda: search=clave=valor
-- Sintaxis de reduccion de columnas: displayonly=columna1;columna2;columna3
-
-## Campos utiles para el articulo
-
-- Name
-- Cost
-- Type
-- Color
-- Inkable
-- Rarity
-- Strength
-- Willpower
-- Lore
-- Body_Text
-- Flavor_Text
-- Image
-- Set_Name
-- Set_ID
-- Set_Num
-- Card_Num
-
-## Referencias
-
-- [Patrón de artículo de set](../../02. Listado de Cartas/Set 12 - Wilds Unknown.md)
-- [Patron de articulo independiente](../../02. Listado de Cartas/Illumineer's Quest - Palace Heist.md)
-- https://lorcana-api.com/docs/sets/fetching-sets
-- https://lorcana-api.com/docs/cards/parameters/search-parameter
-- https://lorcana-api.com/docs/cards/parameters/displayonly-parameter
-## Presentación pública de las cartas
-
-Las importaciones de set mantienen el corpus local de verificación en `02. Listado de Cartas/`; las fichas extensas están excluidas de Publish. No añadir enlaces públicos a sus epígrafes ni volver a convertir «Cartas de Lorcana» en una lista de sets. Para artículos de reglas, verificar la correspondencia exacta en Lorcast y usar la URL de `image_uris.digital.large` o el mapa verificado según la instrucción de enlaces. La fuente de importación del texto local conserva su procedencia; Lorcast facilita el destino de lectura y no sustituye la autoridad normativa.
+Long set records remain local and excluded from Publish; do not recreate a public
+set catalog. For rules articles verify exact Lorcast image correspondence using
+the link guide. API/Lorcast data does not supersede official errata. Normative
+questions use engine query-lorcana and the wiki's separate mode/transaction policy.
+Source/index updates use manage-lorcana-sources separately, never silent rebuilds.

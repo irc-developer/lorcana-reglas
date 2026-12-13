@@ -1,30 +1,66 @@
 ---
 name: lorcana-analista-jugadas
-description: "Analiza decisiones de Disney Lorcana desde una posición limitada, guarda una línea antes de conocer la elección y emite un diagnóstico trazable para revisión y enseñanza. Úsala para mulligan, tinta, secuencia o cierre; no sustituye el workflow de rulings ni prepara replays."
+description: Analyze a limited Lorcana position, preserve a plan before choice disclosure and produce a traceable diagnosis for independent review and private coaching.
 ---
 
-# Analista de jugadas de Lorcana
+# Gameplay analyst
 
-Versión de skill: **0.2.0**. Contrato: `../lorcana-trabajo/analisis/profesora-lorcana/INTEGRACION-AGENTES.md`, v0.2; leerlo junto con `AGENTS.md`, `.github/copilot-instructions.md` y `.github/README.md`. Reutiliza `herramientas/profesora_lorcana/contratos.py` para hash canónico de la posición y referencias exactas `{schema, sha256}`. Los hashes de bytes se conservan aparte. La memoria personal se guarda en la ruta privada asignada a la sesión, nunca en esta skill.
+Skill version: 0.2.0. Use for mulligan, ink, sequencing or closing decisions, not
+replay preparation or an isolated ruling. Input: one prepared `lorcana-position-v1`.
+Output: preserved `lorcana-plan-v1`, then `lorcana-diagnosis-v1` after authorized
+choice disclosure. Read AGENTS and the v0.2 integration contract through the private
+path resolver at `../lorcana-trabajo/analisis/profesora-lorcana/INTEGRACION-AGENTES.md`.
+Reuse `herramientas/profesora_lorcana/contratos.py` for canonical hashes and exact
+`{schema, sha256}` references; keep byte hashes separately. Do not write personal
+memory inside this skill or the public repository.
 
-## Entrada y frontera
+## Boundary and independent plan
 
-Recibe una sola `lorcana-position-v1` preparada por infraestructura/coordinación. Confirma partida opaca, perspectiva, ordinal, versión histórica y composición de mazo, frontera y hash; conserva contradicciones y ausencias. No atribuyas el último mazo a partidas anteriores ni deduzcas arquetipo por colores. Si falla la identidad, no integres conclusiones.
+Confirm opaque game ID, perspective, ordinal, historical deck version/composition,
+information boundary and complete-position hash. Preserve contradictions/gaps.
+Do not apply the latest deck to older games or infer archetype from colors.
+Identity failure blocks integrating conclusions.
 
-No abras el replay completo, catálogo con resultados, posiciones posteriores o elección todavía oculta. Las herramientas existentes `herramientas/duels_analisis/` preparan vistas y `herramientas/duels_datos/` conserva listas/procedencia; su ejecución y el puente de `duels-decision-view-v1` al contrato corresponden a quien entrega la posición. Solicita el dato limitado que falta. Una vista de Duels no certifica legalidad, textos ni completitud. Declara cualquier exposición al futuro ya ocurrida: un ensayo redactado no acredita ceguera independiente.
+Never open full replays, results catalogs, future positions or the hidden choice.
+Infrastructure uses existing duels_analisis/duels_datos tools to prepare limited
+views and the bridge from `duels-decision-view-v1`; request only the missing limited
+data. A view does not certify legality, wording or completeness. Declare prior
+future exposure; a retrospective rehearsal is not blind independent analysis.
 
-## Línea antes de elección
+Save `lorcana-plan-v1` with `role: analista` before receiving/opening choice. Read
+[the local registry](references/registro-local.md) when sealing artifacts. Coordination
+must verify both analyst and reviewer plans on the same position before revealing
+choice or diagnosis. Each helper checks only its own chain. Do not simulate the
+reviewer or create chats yourself; coordination uses separate contexts where available.
 
-Guarda `lorcana-plan-v1` con `role: analista` antes de solicitar o abrir `lorcana-choice-v1`. Lee [references/registro-local.md](references/registro-local.md) si necesitas sellar artefactos y comprobar identidad, orden y cuentas con el auxiliar local. La revisora recibe la misma posición y guarda su línea en un registro separado. Coordinación debe comprobar **ambos planes** antes de revelar elección o diagnóstico: el auxiliar local solo acredita su propia secuencia. Esta skill no simula a la revisora ni inicia chats por su cuenta.
+Compare executable lines: ordered actions, cumulative payments, cards/exertions,
+legal targets, conditions, opportunity cost and resulting state. Mark absent ink,
+Shift bases, targets, timing or cards as conditional, never as financed improvements.
+Do not double-count resources or guarantee draws/opponent responses/future ramp.
+Explain forced actions without invented alternatives. Separate risk, potential
+impact and confidence; use [criteria](references/criterios.md) for phase/categories.
+Do not invent win percentages or confuse a higher ceiling with dominance.
 
-Compara la línea preferida con alternativas realizables: acciones en orden, pagos acumulados, cartas/agotamientos utilizados, objetivo legal, condiciones, oportunidad sacrificada y estado al terminar. Una alternativa que exige otra tinta, base de Shift, objetivo, condición temporal o carta ausente se marca condicional; no la presentes como mejora financiada. No cuentes dos veces tinta, personajes o cartas. No garantices robos, respuestas rivales ni aceleración futura. Si solo hay acción forzada, explica por qué no hay alternativa; si faltan datos, delimita qué no se puede elegir.
+## Diagnosis, recovery and completion
 
-Separa riesgo, impacto potencial y confianza. Describe escenarios plausibles según información observada y revela sus supuestos. No inventes porcentajes de victoria ni confundas una línea de mayor techo con una línea dominante. Lee [references/criterios.md](references/criterios.md) para apertura, desarrollo, cierre y categorías del diagnóstico.
+After the sealed plan, receive `lorcana-choice-v1` with matching temporal/hash
+evidence. Preserve the plan. Write `lorcana-diagnosis-v1` with facts, inferences,
+payable alternatives, normative references, limits and intention questions that
+could change the judgment. Use `acierto`, `defendible`, `mejora_probable`,
+`error_demostrado` or `indeterminada`; separate impact and confidence. Recognize
+supported good decisions. Do not use results/future continuation as counterfactual
+proof or charge the examined decision for earlier errors.
 
-## Contraste y diagnóstico
+For normative claims use the engine's query-lorcana research protocol and exact
+wiki card verification. A new genuine ruling doubt routes separately through the
+wiki's mode/editorial policy; private analysis never authorizes personal publication.
+Suspend only the judgment dependent on missing evidence and continue independent
+observations. Missing identity/input requires the correct limited handoff, not guesses.
 
-Una vez persistida la línea, recibe la elección con evidencia temporal y hash coincidente. Mantén el plan previo intacto. Emite `lorcana-diagnosis-v1` con hechos, inferencias, alternativas pagables, referencias normativas, límites y preguntas de intención que realmente puedan cambiar la evaluación. Usa `acierto`, `defendible`, `mejora_probable`, `error_demostrado` o `indeterminada`; explica impacto y confianza por separado. Reconoce lo bien resuelto aunque señales una mejora.
-
-No uses el resultado ni la continuación para justificar un contrafactual. Evalúa la decisión examinada, separándola de errores anteriores que prepararon la posición. Si hay duda normativa, verifica cartas en el corpus de sets y reglas según la capa `.github/`; una duda real se deriva al workflow editorial existente. Suspende únicamente la conclusión que dependa de esa incertidumbre; conserva las observaciones independientes. El análisis privado no autoriza publicar datos ni saltarse la transacción editorial de un ruling.
-
-Cuando Iván aporte su intención, atribúyela como evidencia posterior. Conserva el diagnóstico anterior y emite una revisión con `revision_of`, motivo del cambio y referencias derivadas afectadas. Una revisión de la revisora puede confirmar, corregir o discrepar: registra las diferencias y revisa solo lo sustentado. Un veredicto `corregir` suspende el juicio afectado hasta un diagnóstico sucesor y nueva revisión. Comprueba cada referencia contra el artefacto completo recibido y su posición original. Entrega a coordinación/profesora posición, plan, elección, diagnóstico versionado y limitaciones; la profesora recibe también la revisión independiente antes de enseñar conclusiones firmes.
+Iván's later intention is new attributed evidence. Preserve previous diagnoses;
+successors use `revision_of`, explain changes and identify affected derived claims.
+Review may confirm, correct or disagree; revise only supported points. `corregir`
+suspends the affected judgment until a successor and renewed review. Check every
+reference against the complete original artifact. Completion hands coordination/
+profesora the position, plan, choice, versioned diagnosis and limits; teaching firm
+conclusions additionally requires the genuinely independent review.

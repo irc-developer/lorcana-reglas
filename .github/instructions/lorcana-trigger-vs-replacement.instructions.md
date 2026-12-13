@@ -1,12 +1,14 @@
 ---
 name: lorcana-trigger-vs-replacement
-description: "Usar cuando un ruling trate timing, movimientos de zona, prevención o sustitución de daño, o si una habilidad actúa como replacement effect o triggered ability."
+description: Investigate timing, replacement and prevention through current official evidence.
 ---
 
-# Timing: disparos frente a reemplazos
-
-- Si un efecto contiene `instead`, trátalo primero como candidato a replacement effect.
-- Si una habilidad empieza por `When`, `Whenever` o `At`, trátala como triggered ability salvo que el propio texto indique otra cosa.
-- Un replacement effect intercepta el evento antes de que ocurra; una triggered ability actúa después de que el evento se complete.
-- En dudas de movimientos de zona, comprueba primero si el evento es reemplazado y, si no lo es, asume que el movimiento ocurre y después se añade el disparo a la bolsa.
-- No mezcles ambos marcos de análisis en la misma explicación sin justificar por qué uno aplica y el otro no.
+Use the engine query-lorcana protocol for timing, zone changes, replacement or
+damage prevention. `instead` is a discovery lead for replacement; `When`, `Whenever`
+and `At` are leads for triggered abilities, never sufficient proof by themselves.
+Read complete current definitions, card text, exceptions and clarifications.
+Verify whether an effect changes the event before it occurs or triggers from the
+completed event, then reconstruct bag entry/resolution and GSC at the appropriate
+points. Do not assume a zone movement occurs before checking a replacement or
+collapse distinct mechanisms without source-backed justification. This reference
+is a research checklist, not remembered normative authority.

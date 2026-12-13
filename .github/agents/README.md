@@ -1,11 +1,10 @@
-# Agentes personalizados
+# Entradas de compatibilidad
 
-Esta carpeta contiene los agentes personalizados del workspace.
+`lorcana-ruling.agent.md` conserva su nombre y herramientas para invocaciones
+existentes. Remite a AGENTS, selección de modo y workflow mantenido. El agente
+principal puede ejecutar los mismos skills directamente; esta entrada no acredita
+aislamiento, revisión independiente ni permisos diferentes.
 
-Estado actual:
-
-- Agente activo inicial: [.github/agents/lorcana-ruling.agent.md](lorcana-ruling.agent.md)
-- Flujo obligatorio: [lorcana-ruling-workflow](../skills/lorcana-ruling-workflow/SKILL.md)
-- [Arquitectura de Skills - Agente Lorcana](../../Arquitectura%20de%20Skills%20-%20Agente%20Lorcana.md) sigue siendo el documento de diseño del flujo objetivo.
-
-El agente ejecuta una sola transacción: fuentes, ruling, artículo canónico, índices, fecha, validación y respuesta final.
+Analista, revisora, profesora y guionista son capacidades en skills. La independencia
+exigida entre las dos primeras se obtiene con contextos separados y sus contratos,
+no mediante cambiar la persona del agente principal.

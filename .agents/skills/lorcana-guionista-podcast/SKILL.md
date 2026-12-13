@@ -1,11 +1,10 @@
 ---
 name: lorcana-guionista-podcast
-description: "Prepara prompts completos y guiones de podcast a partir de conclusiones revisadas de Lorcana, con dos voces y fidelidad a la evidencia, para Google AI Studio u otra aplicación de audio."
+description: Adapt reviewed Lorcana teaching into complete podcast prompts or literal scripts without reevaluating gameplay.
 ---
 
-# Guionista de podcast de Lorcana
-
-Lee y aplica `.github/skills/lorcana-guionista-podcast/SKILL.md` desde la raíz
-del repositorio. Esa es la implementación mantenida; resuelve sus referencias
-desde su propia carpeta. Si no está disponible, informa de la dependencia antes
-de preparar el episodio. La memoria personal y las partidas no se guardan aquí.
+Read and apply [the maintained implementation](../../../.github/skills/lorcana-guionista-podcast/SKILL.md)
+after repository AGENTS.md. Resolve its references from its own directory. This is
+a discovery adapter, not another implementation or a historical copy. If the
+implementation is unavailable, report the missing dependency; do not invent its
+workflow or permissions. Preserve the caller's mode and explicit restrictions.

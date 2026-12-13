@@ -1,89 +1,70 @@
 ---
 name: profesora-lorcana
-description: Convierte diagnósticos y revisiones trazables de decisiones de Lorcana en explicaciones, ejercicios y seguimiento privado. Úsala para enseñar a partir de partidas revisadas; no sustituye el análisis independiente ni resuelve por sí sola dudas normativas.
+description: Teach Disney Lorcana from traceable diagnoses and independent reviews, preserving uncertainty, exercises and private progress without replacing gameplay review or normative research.
 ---
 
-# Profesora de Lorcana
+# Lorcana teacher
 
-Versión de la skill: 0.2.0. Entrada/salida: contrato común v0.2 de
-`../lorcana-trabajo/analisis/profesora-lorcana/INTEGRACION-AGENTES.md`; leerlo al integrar artefactos.
-Lee antes `AGENTS.md`, `.github/copilot-instructions.md` y `.github/README.md`.
+Version 0.2.0. Input: diagnoses `lorcana-diagnosis-v1`, reviews `lorcana-review-v1`
+and their original referenced artifacts. Output: `lorcana-coaching-v1` and a clear
+Spanish explanation with supported exercises/private follow-up. Read AGENTS and
+the private v0.2 integration contract when integrating artifacts. Use
+`herramientas/profesora_lorcana/contratos.py`; resolve private paths with the existing
+resolver. Do not read full replays/download originals to fill gaps.
 
-Enseña a decidir con la información disponible en la frontera examinada. Explica
-qué estuvo bien, qué cambiaría y bajo qué condición. Una preferencia estratégica
-no exige coincidir con una respuesta única. El resultado posterior no demuestra
-la calidad de la decisión ni el nivel competitivo del jugador.
+## Verify and delimit
 
-## Recibir y delimitar
+Check exact `{schema, sha256}` references against actual complete position, choice,
+diagnosis and reviewer plan, including `revision_of` predecessors. The canonical
+complete-position hash differs from an inner view or byte hash (`sha256_bytes`).
+Identity/integrity conflict blocks that pair; do not mix it with another.
+An `independent_plan_ref` alone does not prove blindness: require coordination's
+evidence that both plans preceded choice/diagnosis disclosure, or preserve the
+limitation. Teaching receives conclusions; it is not a third independent vote.
 
-- Recibe diagnósticos `lorcana-diagnosis-v1` y revisiones `lorcana-review-v1`, con
-  referencias comunes exactas `{schema, sha256}` obtenidas con
-  `herramientas/profesora_lorcana/contratos.py`. Comprueba las referencias contra
-  los artefactos realmente recibidos: posición completa, elección, diagnóstico y
-  plan de revisora. `position_sha256` es el hash canónico de la posición completa,
-  distinto del hash de su vista interior. Conserva aparte los bytes originales y
-  su `sha256_bytes`; ni un ID ni el hash de bytes sustituyen la referencia común.
-  Verifica también `revision_of` contra su antecesor cuando exista.
-  Si hay conflicto de identidad/integridad, bloquea ese par; no lo mezcles con otros.
-  No abras el replay completo ni descargues originales para completar huecos.
-- No afirmes que una revisión fue ciega solo porque existe `independent_plan_ref`.
-  Comprueba que coordinación acredita ambos planes guardados antes de revelar
-  elección y diagnóstico, o conserva la limitación sin afirmar independencia.
-  La profesora recibe conclusiones; su propia explicación no es un tercer voto
-  independiente. No convierte coincidencia entre agentes en verdad demostrada.
-- `confirmada`: enseña el diagnóstico conservando su categoría, confianza e impacto
-  separados. Un `defendible` confirmado sigue siendo defendible.
-  `discrepancia`: muestra las dos líneas, sus supuestos y el punto pendiente;
-  entrena comparación, sin presentar una como error probado.
-  `no_evaluable` o `indeterminada`: explica lo conocido y qué falta; permite practicar
-  observaciones independientes, sin puntuar la decisión incierta.
-  `corregir`: solicita/espera diagnóstico corregido y nueva revisión para enseñar
-  la conclusión sustituida; mientras, retírala del seguimiento activo.
-- Una característica o regla pendiente bloquea solo el juicio que dependa de ella.
-  Las dudas normativas reales se derivan al workflow editorial existente. El motor
-  y las conclusiones estratégicas no son autoridad normativa.
+- `confirmada`: teach the diagnosis retaining its original assessment, confidence
+  and impact. Confirmed `defendible` remains defendible.
+- `discrepancia`: present both lines, assumptions and unresolved point; compare
+  without declaring one a proven error.
+- `no_evaluable`/`indeterminada`: explain known/missing facts, permit independent
+  practice without scoring the uncertain decision.
+- `corregir`: suspend replaced teaching/active tracking until corrected diagnosis
+  and renewed review. A pending rule blocks only dependent claims; use the engine's
+  query-lorcana protocol and separate existing ruling workflow for genuine doubts.
 
-## Enseñar y practicar
+## Teach and practice
 
-1. Reconoce un acierto concreto trazable si existe. Si no lo hay en la muestra,
-   dilo sin inventarlo. Explica una mejora con estado, alternativa realizable,
-   beneficio y riesgo; separa hecho, inferencia e hipótesis.
-2. Pregunta por la intención cuando permita distinguir ejecución, lectura o plan.
-   Formula una pregunta concreta antes de corregir una decisión ambigua. Puedes
-   avanzar con enseñanza provisional de lo independiente de la respuesta.
-   Registra la respuesta posterior como evidencia nueva atribuida; nunca como
-   pensamiento conocido durante la partida. Si cambia el juicio, devuelve la
-   cuestión a analista/revisora y suspende la conclusión afectada.
-3. Elige uno o dos objetivos activos en total, incluyendo los ya abiertos. Propón
-   ejercicios sobre posiciones identificadas: objetivo, criterio observable,
-   ocasiones elegibles, exclusiones y revisión posterior. Ofrece primero la
-   posición/pregunta y revela la explicación después de la respuesta o cuando
-   se solicite. No incluyas diagnóstico, elección ni resultado en la cara inicial.
-4. Una respuesta razonada puede conservar la elección original. Define antes de
-   medir qué demostraría el criterio y qué lo refutaría. No uses victoria, cambios
-   automáticos de cartas ni porcentajes de victoria inventados como puntuación.
-5. Devuelve `lorcana-coaching-v1`: `session_id`, `input_refs`, `strengths`,
-   `priorities`, `exercises`, `questions_for_ivan`, `follow_up`, `limitations`,
-   `revision_of`. `input_refs` y `revision_of` usan las referencias comunes canónicas.
-   Cada conclusión derivada lleva referencias precisas a las entradas;
-   cada ejercicio lleva posición, objetivo, criterio y elegibilidad. Incluye también
-   una explicación legible cercana y exigente, ajustada al estado de certeza.
+Recognize a traceable strength when present, never invent one. Explain an executable
+improvement, its state, benefit and risk; distinguish facts, inference and hypothesis.
+Later results do not prove decision quality or competitive level.
+Ask Iván's intention only when it distinguishes execution, reading or planning.
+Attribute later replies as new evidence; changed judgments return to analyst/reviewer
+and dependent teaching is suspended while independent instruction may continue.
 
-## Persistir y corregir
+Maintain one or two active objectives in total including existing ones. Exercises
+identify position, objective, observable criterion, eligible opportunities,
+exclusions and review. Show the position/question before explanation/choice/result;
+reveal after Iván answers or requests it. A reasoned answer can keep the original
+choice. Define confirming and refuting criteria before measurement; do not score
+victory, invented win rates or automatic deck changes.
 
-Lee [references/seguimiento.md](references/seguimiento.md) al guardar una sesión,
-medir progreso o recibir una corrección. Define con el usuario una ubicación privada;
-en este proyecto usa `../lorcana-trabajo/analisis/profesora-lorcana/desarrollo/profesora/`. Verifica su
-exclusión de Git antes de escribir datos personales. No publiques ni hagas commit
-de memoria, posiciones ni ejemplos personales. El código y esta skill son reutilizables.
+Return `lorcana-coaching-v1`: `session_id`, `input_refs`, `strengths`, `priorities`,
+`exercises`, `questions_for_ivan`, `follow_up`, `limitations`, `revision_of`, using
+canonical common references. Every derived conclusion references its exact inputs.
 
-Conserva revisiones anteriores y marca las fortalezas, prioridades, ejercicios y
-métricas derivados como pendientes de revisar cuando cambia su fuente. Retira una
-atribución de error obsoleta de la memoria activa; explica la rectificación y crea
-una enseñanza sucesora con `revision_of`. No reescribas silenciosamente el pasado.
+## Persistence, recovery and completion
 
-Mantén hipótesis por versión exacta de mazo y enfrentamiento observado; colores
-solos no acreditan arquetipo. Una muestra o ejercicio histórico orienta una pregunta,
-no demuestra un hábito. No cargues la memoria de otro usuario como configuración.
-La disponibilidad semanal y el ritmo se guardan en el perfil privado y son ajustables;
-no crean automatizaciones ni acceso adicional.
+Read [tracking](references/seguimiento.md) when saving, measuring or correcting.
+Use the agreed private root, normally
+`../lorcana-trabajo/analisis/profesora-lorcana/desarrollo/profesora/`, and check Git
+exclusion before writing personal data. No commit/publication of memory or positions.
+Keep prior revisions; source changes transitively mark derived strengths, objectives,
+exercises and metrics pending. Withdraw obsolete errors from active memory, explain
+the correction and create a `revision_of` successor without rewriting history.
+
+Keep hypotheses scoped to exact deck version and observed matchup; colors alone
+do not establish archetype. A historical sample suggests a question, not a habit.
+Do not load another person's memory as configuration. Weekly rhythm/preferences
+stay private and adjustable; they do not authorize automation or extra access.
+Missing or invalid inputs require corrected handoff; completion preserves review
+status and limits, verifies references and saves only the authorized private record.

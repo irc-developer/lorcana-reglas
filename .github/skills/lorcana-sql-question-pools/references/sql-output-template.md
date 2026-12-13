@@ -1,6 +1,6 @@
 # Plantilla de salida SQL
 
-Usa esta referencia como guía resumida y toma como plantilla estructural base [plantilla_pregunta.sql](../../../plantilla_pregunta.sql).
+Usa esta referencia como guía resumida y toma como plantilla estructural base [plantilla_pregunta.sql](../../../../plantilla_pregunta.sql).
 
 ## Bloques obligatorios por pregunta
 
