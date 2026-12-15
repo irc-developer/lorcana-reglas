@@ -1,6 +1,6 @@
 # ÍNDICE - Casos de ejemplo y aclaraciones (Carpeta 11)
 
-**Total de casos:** 266 | **Última actualización:** 15 de diciembre de 2026
+**Total de casos:** 267 | **Última actualización:** 15 de diciembre de 2026
 
 ---
 
@@ -60,7 +60,7 @@ Casos sobre el orden de resolución, timing de efectos y secuencia de resolució
 
 ---
 
-### 11.2. Zonas y Movimientos (28 casos)
+### 11.2. Zonas y Movimientos (29 casos)
 
 Casos sobre movimiento de cartas entre zonas (mano, juego, descarte, bolsa, mazo).
 
@@ -80,18 +80,19 @@ Casos sobre movimiento de cartas entre zonas (mano, juego, descarte, bolsa, mazo
 14. [[Héctor Rivera - Worldwide Sensation sí dispara The Torn Corner|Héctor Rivera - Worldwide Sensation sí dispara The Torn Corner.md]] — Incluye The Cold Never Bothered Me: mirar no cambia la zona de origen y cada copia genera su disparo.
 15. [[Hide Away sobre The Black Cauldron con Hades debajo|Hide Away sobre The Black Cauldron con Hades debajo.md]]
 16. [[Look What You've Done no se dispara al terminar de resolverse|Look What You've Done no se dispara al terminar de resolverse.md]] **(NUEVO: ATTACK OF THE VINE)**
-17. [[Poner una carta del mazo en tu mano no es robar ni dispara Diablo - Devoted Herald|Poner una carta del mazo en tu mano no es robar ni dispara Diablo - Devoted Herald.md]]
-18. [[Remember Me permite jugar personajes desde la mano y el descarte|Remember Me permite jugar personajes desde la mano y el descarte.md]] — The Horned King no evita la restricción de nombres; Retro Evolution Device puede volver a jugar al mismo Mickey desterrado si su nombre sigue permitido; Shift permite jugar a Max Goof - Chart Topper desde el descarte por 4, entrando agotado. Pocahontas juega gratis desde la mano o el descarte y respeta los nombres ya bloqueados.
-19. [[Revelar cartas del mazo|Revelar cartas del mazo.md]]
-20. [[Sulley & Boo permite jugar las cartas que estaban boca abajo|Sulley & Boo permite jugar las cartas que estaban boca abajo.md]] **(NUEVO: ATTACK OF THE VINE)**
-21. [[The Queen - Conceited Ruler y descarte sin retorno|The Queen - Conceited Ruler y descarte sin retorno.md]]
-22. [[Tod + You Came Back y habilidades en el Bolsa|Tod + You Came Back y habilidades en el Bolsa.md]]
-23. [[Under the Sea y reordenación de pilas al mazo|Under the Sea y reordenación de pilas al mazo.md]]
-24. [[Ursula - Deal Maker solo puede elegir un personaje en juego|Ursula - Deal Maker solo puede elegir un personaje en juego.md]]
-25. [[Vanish e interacciones|Vanish e interacciones.md]] — Elegir a dos Iago ilesos con Making Magic dispara Vanish dos veces.
-26. [[Ward, funcionamiento en descarte|Ward, funcionamiento en descarte.md]]
-27. [[Diablo y el robo aparente tras un desafío|Diablo y el robo aparente tras un desafío.md]] **(DISCORD 2026)**
-28. [[Belle - Apprentice Inventor puede jugarse al desterrar The Black Cauldron]]
+17. [Milo cuenta dos entradas de la misma canción en el descarte](<11.2. Zonas y Movimientos/Milo cuenta dos entradas de la misma canción en el descarte.md>) — Akood et Emuti recuperada con Max Goof - Rebellious Teen cuenta dos entradas para Milo.
+18. [[Poner una carta del mazo en tu mano no es robar ni dispara Diablo - Devoted Herald|Poner una carta del mazo en tu mano no es robar ni dispara Diablo - Devoted Herald.md]]
+19. [[Remember Me permite jugar personajes desde la mano y el descarte|Remember Me permite jugar personajes desde la mano y el descarte.md]] — The Horned King no evita la restricción de nombres; Retro Evolution Device puede volver a jugar al mismo Mickey desterrado si su nombre sigue permitido; Shift permite jugar a Max Goof - Chart Topper desde el descarte por 4, entrando agotado. Pocahontas juega gratis desde la mano o el descarte y respeta los nombres ya bloqueados.
+20. [[Revelar cartas del mazo|Revelar cartas del mazo.md]]
+21. [[Sulley & Boo permite jugar las cartas que estaban boca abajo|Sulley & Boo permite jugar las cartas que estaban boca abajo.md]] **(NUEVO: ATTACK OF THE VINE)**
+22. [[The Queen - Conceited Ruler y descarte sin retorno|The Queen - Conceited Ruler y descarte sin retorno.md]]
+23. [[Tod + You Came Back y habilidades en el Bolsa|Tod + You Came Back y habilidades en el Bolsa.md]]
+24. [[Under the Sea y reordenación de pilas al mazo|Under the Sea y reordenación de pilas al mazo.md]]
+25. [[Ursula - Deal Maker solo puede elegir un personaje en juego|Ursula - Deal Maker solo puede elegir un personaje en juego.md]]
+26. [[Vanish e interacciones|Vanish e interacciones.md]] — Elegir a dos Iago ilesos con Making Magic dispara Vanish dos veces.
+27. [[Ward, funcionamiento en descarte|Ward, funcionamiento en descarte.md]]
+28. [[Diablo y el robo aparente tras un desafío|Diablo y el robo aparente tras un desafío.md]] **(DISCORD 2026)**
+29. [[Belle - Apprentice Inventor puede jugarse al desterrar The Black Cauldron]]
 
 ---
 
@@ -394,14 +395,14 @@ Casos de reglas de torneo y correcciones aplicadas por los Lore Guides durante u
 | Categoría                        | Casos | % Total |
 | -------------------------------- | ----- | ------- |
 | **11.0 Timing y Resolución** | 45 | 16.9% |
-| **11.2 Zonas y Movimientos** | 28 | 10.5% |
-| **11.3 Costes y Requisitos** | 26 | 9.8% |
-| **11.4 Habilidades** | 38 | 14.3% |
+| **11.2 Zonas y Movimientos** | 29 | 10.9% |
+| **11.3 Costes y Requisitos** | 26 | 9.7% |
+| **11.4 Habilidades** | 38 | 14.2% |
 | **11.5 Keywords** | 24 | 9.0% |
-| **11.6 Interacciones Complejas** | 69 | 25.9% |
+| **11.6 Interacciones Complejas** | 69 | 25.8% |
 | **11.7 Dudas por desarrollar** | 7 | 2.6% |
 | **11.8 Correcciones de jugadas** | 29 | 10.9% |
-| **TOTAL** | **266** | **100%** |
+| **TOTAL** | **267** | **100%** |
 
 ---
 
@@ -458,6 +459,7 @@ Casos de reglas de torneo y correcciones aplicadas por los Lore Guides durante u
 - **Boost**: [[Boost olvidado al poner carta debajo en torneo]] | [[Fairy Godmother – Magical x2]] | [[Hades - Looking for a Deal sobre personaje con Boost]]
 
 ### Por concepto
+- **La misma canción entra dos veces en el descarte**: [[Milo cuenta dos entradas de la misma canción en el descarte|Milo cuenta ambas entradas aunque Max recupere la misma copia]]
 - **Colocación de tintas, mazo y descarte**: [[Colocación del pozo de tinta, el mazo y el descarte|Distribución, orientación y pilas en reglas generales y torneos]]
 - **Buscar en el mazo**: [[Buscar en el mazo y cuándo barajar|Cuándo hay que barajar y qué hacer si solo miras las cartas superiores]]
 
