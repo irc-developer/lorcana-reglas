@@ -82,7 +82,11 @@ candidate and both writer locks. Use a new result file; exclusive creation
 prevents overwriting an artifact produced by another writer. The full set of
 versions per path and the actual change report must match the reviewed plan.
 Index rebuild and pair installation share the index writer lock; bypassing
-writers are detected again between replacements and never silently overwritten.
+writers trigger failure when detected between replacements. Recheck companions,
+retired paths and the reviewed plan after installation before emitting success.
+A detected change leaves closure pending and preserves concurrent data, even when
+the installed derived pair is coherent. The lock coordinates engine writers; it
+cannot impose exclusion on arbitrary direct filesystem writes.
 
 A lock or stale plan requires diagnosis, not automatic deletion of someone else's
 lock or retry with wider authority. A partial failure preserves local wiki edits,
