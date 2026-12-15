@@ -1,6 +1,6 @@
 # ÍNDICE - Casos de ejemplo y aclaraciones (Carpeta 11)
 
-**Total de casos:** 266 | **Última actualización:** 5 de diciembre de 2026
+**Total de casos:** 266 | **Última actualización:** 15 de diciembre de 2026
 
 ---
 
@@ -81,7 +81,7 @@ Casos sobre movimiento de cartas entre zonas (mano, juego, descarte, bolsa, mazo
 15. [[Hide Away sobre The Black Cauldron con Hades debajo|Hide Away sobre The Black Cauldron con Hades debajo.md]]
 16. [[Look What You've Done no se dispara al terminar de resolverse|Look What You've Done no se dispara al terminar de resolverse.md]] **(NUEVO: ATTACK OF THE VINE)**
 17. [[Poner una carta del mazo en tu mano no es robar ni dispara Diablo - Devoted Herald|Poner una carta del mazo en tu mano no es robar ni dispara Diablo - Devoted Herald.md]]
-18. [[Remember Me permite jugar personajes desde la mano y el descarte|Remember Me permite jugar personajes desde la mano y el descarte.md]] — The Horned King no evita la restricción de nombres; Retro Evolution Device puede volver a jugar al mismo Mickey desterrado si su nombre sigue permitido; Shift permite jugar a Max Goof - Chart Topper desde el descarte por 4, entrando agotado.
+18. [[Remember Me permite jugar personajes desde la mano y el descarte|Remember Me permite jugar personajes desde la mano y el descarte.md]] — The Horned King no evita la restricción de nombres; Retro Evolution Device puede volver a jugar al mismo Mickey desterrado si su nombre sigue permitido; Shift permite jugar a Max Goof - Chart Topper desde el descarte por 4, entrando agotado. Pocahontas juega gratis desde la mano o el descarte y respeta los nombres ya bloqueados.
 19. [[Revelar cartas del mazo|Revelar cartas del mazo.md]]
 20. [[Sulley & Boo permite jugar las cartas que estaban boca abajo|Sulley & Boo permite jugar las cartas que estaban boca abajo.md]] **(NUEVO: ATTACK OF THE VINE)**
 21. [[The Queen - Conceited Ruler y descarte sin retorno|The Queen - Conceited Ruler y descarte sin retorno.md]]
@@ -416,6 +416,7 @@ Casos de reglas de torneo y correcciones aplicadas por los Lore Guides durante u
 - **Woody y Grandmother Willow** — [[Woody y Grandmother Willow - el coste impreso al jugar gratis|Coste impreso y descuento al jugar gratis]]
 - **Acumulación de palabras clave** — [[Palabras clave repetidas y duración|Duración de Evasivo, Temerario y Apoyo]]
 - **Un Poco Loco con un personaje**: [[Elegir múltiples objetivos|Elegir dos es un requisito; no se devuelve el único personaje]]
+- **Remember Me y Pocahontas**: [[Remember Me permite jugar personajes desde la mano y el descarte|STAY CLOSE: entrada preparada desde la mano o agotada desde el descarte; jugar gratis respeta los nombres bloqueados]]
 - **Remember Me y Retro Evolution Device**: [[Remember Me permite jugar personajes desde la mano y el descarte|Volver a jugar al Mickey desterrado y bloquear su nombre]]
 - **Cheshire Cat - Inexplicable**: [[Cheshire Cat - Inexplicable y el destino del daño|El origen puede ser rival; el destino siempre es rival del jugador que genera el efecto]]
 - **Ariel y Strike A Good Match**: [[Ariel Ethereal Voice, boost y Beyond the Horizon|El robo adicional espera a los dos robos y al descarte de la canción]]

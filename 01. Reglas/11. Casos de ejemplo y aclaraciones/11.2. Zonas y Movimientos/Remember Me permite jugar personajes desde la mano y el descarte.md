@@ -6,6 +6,8 @@ Si canto Remember Me con [Mickey Mouse - Snowboard Ace](https://cards.lorcast.io
 
 Si tengo a [Max Goof - Karaoke Star](https://cards.lorcast.io/card/digital/large/crd_4dd1978db30c48c59bb51e42294a31ac.avif?1790278574) en juego y canto Remember Me con otros personajes, ¿puedo jugar a [Max Goof - Chart Topper](https://cards.lorcast.io/card/digital/large/crd_520397ac5c7a4811b50c9adea4f2f1c9.avif?1755540594) desde el descarte pagando Shift 4 para colocarlo encima de Karaoke Star? ¿Entra agotado aunque el personaje inferior esté preparado, o debo pagar su coste de tinta de 6?
 
+Después de resolver Remember Me, juego a [Pocahontas - Guiding the Tribe](https://cards.lorcast.io/card/digital/large/crd_cc621d8465484cf8a35ac05f444d3f50.avif?1783188299) desde el descarte pagando su coste de 2. ¿Su habilidad **STAY CLOSE** permite jugar gratis un personaje de coste 1 desde el descarte? ¿Qué cambia si lo juego desde la mano o si ya había jugado desde el descarte otro personaje con ese nombre este turno?
+
 ---
 
 ## ✅ Respuesta
@@ -33,6 +35,23 @@ La prohibición de Remember Me termina con el turno. El permiso de The Horned Ki
 **La aclaración oficial confirma que puedes combinar Remember Me con un efecto que te permita jugar un personaje gratis.** Puedes elegir una carta legal del descarte: el coste gratuito sustituye el pago normal, pero el personaje entra agotado y su nombre queda bloqueado por Remember Me. El permiso de zona no anula otros requisitos.
 
 Resolver Remember Me durante el turno rival, si algún efecto lo permite, no concede por sí solo una acción de turno para jugar. Necesitas además un efecto que te dé una oportunidad de jugar un personaje en ese momento. En esa oportunidad el permiso de descarte sí puede utilizarse. Las dos preguntas sobre Remember Me de las notas oficiales de Hyperia City aclaran estos supuestos.
+
+---
+
+### Pocahontas permite elegir entre la mano y el descarte
+
+**Sí: STAY CLOSE puede jugar gratis un personaje de coste exactamente 1 desde la mano o desde el descarte mientras Remember Me esté activo.** No permite jugar uno de coste superior aunque un descuento reduzca su pago a 1.
+
+Pocahontas entra agotada al jugarla desde el descarte y queda bloqueado el nombre **Pocahontas** para las siguientes jugadas de ese turno. Estar agotada no impide que se dispare STAY CLOSE: su condición es que la juegues. La habilidad se añade a la bolsa y puede resolverse después de completar la jugada de Pocahontas.
+
+Al resolver STAY CLOSE, la zona de origen del personaje de coste 1 determina las consecuencias de Remember Me, siempre que su nombre siga permitido y no haya otros efectos que cambien su entrada:
+
+| Desde dónde lo juegas | Cómo entra | Restricción de nombres de Remember Me |
+| --- | --- | --- |
+| Descarte | Agotado y gratis | Su nombre queda bloqueado para las siguientes jugadas del turno, desde cualquier zona. |
+| Mano | Preparado y gratis | Esta jugada no añade un nombre bloqueado; después puedes jugar ese nombre desde el descarte si sigue siendo legal. |
+
+**Jugar desde la mano no evita un bloqueo anterior.** Por ejemplo, si con Remember Me activo ya habías jugado desde el descarte un personaje de coste 1 y después juegas a Pocahontas, STAY CLOSE no puede jugar desde la mano otro personaje con ese mismo nombre. La prohibición de Remember Me prevalece sobre el permiso de jugar gratis. Puedes optar por otro personaje legal de coste 1 o no jugar ninguno.
 
 ---
 
@@ -81,7 +100,7 @@ SLIPPERY SLOPE se dispara una vez al salir Mickey de la zona de juego y otra vez
 
 ### Fuentes oficiales
 
-- [Comprehensive Rules 2.3.0](https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf), reglas 1.2.2 (p. 3), 4.3.2–4.3.4 (p. 13), 4.4.3.4–4.4.5 (p. 14), 5.2.6 (p. 22), 6.1.7 y 6.1.13.4–6.1.13.5 (pp. 27–29), 6.2.3 y 6.2.6 (pp. 30–31), 6.4 (p. 32), 6.7.9 (p. 38), 8.10.1–8.10.5 (p. 42) y 8.12 (pp. 43–44).
+- [Comprehensive Rules 2.3.0](https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf), reglas 1.2.2 (p. 3), 4.3.2–4.3.5 (p. 13), 4.4.3.4–4.4.5 (p. 14), 5.1.1.1 (p. 19), 5.2.6 (p. 22), 6.1.7 y 6.1.13.4–6.1.13.5 (pp. 27–29), 6.2.3 y 6.2.6 (pp. 30–31), 6.4 (p. 32), 6.7.9 (p. 38), 8.10.1–8.10.5 (p. 42) y 8.12 (pp. 43–44).
 - [Notas oficiales de Hyperia City](https://disneylorcana.com/en/news/2026/10/disney-lorcana-tcg-set-release-notes-hyperia-city/), apartado Remember Me: permiso de jugar desde el descarte, entrada agotada y restricción de nombres, incluso al combinarlo con jugar gratis.
 
 ---
