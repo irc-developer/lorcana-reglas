@@ -1,6 +1,6 @@
 # ÍNDICE - Casos de ejemplo y aclaraciones (Carpeta 11)
 
-**Total de casos:** 267 | **Última actualización:** 15 de diciembre de 2026
+**Total de casos:** 268 | **Última actualización:** 15 de diciembre de 2026
 
 ---
 
@@ -8,7 +8,7 @@
 
 > **(NUEVO: ATTACK OF THE VINE)** identifica los casos incorporados desde las *Set Release Notes: Attack of the Vine!*.
 
-### 11.0. Timing y Resolución (45 casos)
+### 11.0. Timing y Resolución (46 casos)
 
 Casos sobre el orden de resolución, timing de efectos y secuencia de resolución.
 
@@ -50,13 +50,14 @@ Casos sobre el orden de resolución, timing de efectos y secuencia de resolució
 36. [[Volver atrás una jugada legal por cambio de plan|Volver atrás una jugada legal por cambio de plan.md]]
 37. [[Wasabi y Shere Khan - gota antes de resolver Twin Blades|Wasabi y Shere Khan - gota antes de resolver Twin Blades.md]]
 38. [[Woody - Helping a Friend resuelve las opciones en el orden impreso|Woody - Helping a Friend resuelve las opciones en el orden impreso.md]] **(NUEVO: ATTACK OF THE VINE)**
-39. [[World's Greatest Criminal Mind sin objetivo válido|World's Greatest Criminal Mind sin objetivo válido.md]]
-40. [[Milo - Scholar's Gambit, descartar y devolver personaje|Milo - Scholar's Gambit, descartar y devolver personaje.md]] **(DISCORD 2026)**
-41. [[Bambi - Ethereal Fawn y Dr. Bushroot - Evil Botanist en un desafío|Bambi - Ethereal Fawn y Dr. Bushroot - Evil Botanist en un desafío.md]]
-42. [[Minnie Mouse - Urban Visionary y las dos decisiones opcionales]]
-43. [[Madam Mim - Resourceful Trickster y las gotas usadas antes de entrar]]
-44. [[Thomas O'Malley - Savvy Vagabond, revelaciones y costes empatados]]
-45. [[Dodge! y Mickey - de quién es el próximo turno|Dodge! y Mickey - de quién es el próximo turno.md]] — «Tu próximo turno» remite a quien generó el efecto, también sobre un personaje rival.
+39. [Woody y Buzz Coconut - descuento, nombres y orden del robo](<11.0. Timing y Resolución/Woody y Buzz Coconut - descuento, nombres y orden del robo.md>) — El robo dependiente del descuento ocurre antes de entrar; TO INFINITY… espera a terminar de jugar.
+40. [[World's Greatest Criminal Mind sin objetivo válido|World's Greatest Criminal Mind sin objetivo válido.md]]
+41. [[Milo - Scholar's Gambit, descartar y devolver personaje|Milo - Scholar's Gambit, descartar y devolver personaje.md]] **(DISCORD 2026)**
+42. [[Bambi - Ethereal Fawn y Dr. Bushroot - Evil Botanist en un desafío|Bambi - Ethereal Fawn y Dr. Bushroot - Evil Botanist en un desafío.md]]
+43. [[Minnie Mouse - Urban Visionary y las dos decisiones opcionales]]
+44. [[Madam Mim - Resourceful Trickster y las gotas usadas antes de entrar]]
+45. [[Thomas O'Malley - Savvy Vagabond, revelaciones y costes empatados]]
+46. [[Dodge! y Mickey - de quién es el próximo turno|Dodge! y Mickey - de quién es el próximo turno.md]] — «Tu próximo turno» remite a quien generó el efecto, también sobre un personaje rival.
 
 ---
 
@@ -394,15 +395,15 @@ Casos de reglas de torneo y correcciones aplicadas por los Lore Guides durante u
 
 | Categoría                        | Casos | % Total |
 | -------------------------------- | ----- | ------- |
-| **11.0 Timing y Resolución** | 45 | 16.9% |
-| **11.2 Zonas y Movimientos** | 29 | 10.9% |
+| **11.0 Timing y Resolución** | 46 | 17.2% |
+| **11.2 Zonas y Movimientos** | 29 | 10.8% |
 | **11.3 Costes y Requisitos** | 26 | 9.7% |
 | **11.4 Habilidades** | 38 | 14.2% |
 | **11.5 Keywords** | 24 | 9.0% |
-| **11.6 Interacciones Complejas** | 69 | 25.8% |
+| **11.6 Interacciones Complejas** | 69 | 25.7% |
 | **11.7 Dudas por desarrollar** | 7 | 2.6% |
-| **11.8 Correcciones de jugadas** | 29 | 10.9% |
-| **TOTAL** | **267** | **100%** |
+| **11.8 Correcciones de jugadas** | 29 | 10.8% |
+| **TOTAL** | **268** | **100%** |
 
 ---
 
@@ -411,6 +412,7 @@ Casos de reglas de torneo y correcciones aplicadas por los Lore Guides durante u
 - **Tod y retirada de daño sin chosen**: [[Tod e I'm Never Not by Your Side - elección pendiente de aclaración|I'm Never Not by Your Side: elección pendiente de aclaración]]
 
 ### Por mecánica de cartas
+- **Woody y Buzz Coconut** — [[Woody y Buzz Coconut - descuento, nombres y orden del robo|Descuento y robo antes de entrar; orden con TO INFINITY…]]
 - **Windstorm, Lilo y dos Mérida** — [[Windstorm, Lilo y dos Mérida - infligir y recibir daño|¿La acción inflige daño aunque Lilo no lo reciba? Interpretaciones no confirmadas oficialmente]]
 - **Isabela y Luisa Madrigal** — [[Mover daño no es retirar daño|Dos retiradas de daño generan dos disparos de Do No Wrong]]
 - **Stone by Day y robo de turno** — [[Enderezar un personaje|Preparar con dos cartas en la mano antes de robar la tercera]]
