@@ -1,6 +1,6 @@
 # ÍNDICE - Casos de ejemplo y aclaraciones (Carpeta 11)
 
-**Total de casos:** 268 | **Última actualización:** 15 de diciembre de 2026
+**Total de casos:** 268 | **Última actualización:** 16 de diciembre de 2026
 
 ---
 
@@ -117,7 +117,7 @@ Casos sobre pago de costes, requisitos y cómo se calculan.
 14. [[Pagar costes en la fase de final de turno|Pagar costes en la fase de final de turno.md]]
 15. [[Pagar un coste y resistir|Pagar un coste y resistir.md]] — Incluye cómo Shere Khan - Fierce and Furious se prepara con WILD RAGE aunque Resist reduzca el daño a 0.
 16. [[Rc - Remote-Controlled Car, quest por efecto y lore sin quest|Rc - Remote-Controlled Car, quest por efecto y lore sin quest.md]]
-17. [[Reducciones de coste apiladas - Akood et Emuti y Grandmother Willow|Reducciones de coste apiladas - Akood et Emuti y Grandmother Willow.md]]
+17. [[Reducciones de coste apiladas - Akood et Emuti y Grandmother Willow|Reducciones de coste apiladas - Akood et Emuti y Grandmother Willow.md]] — Circle of Life consume la reducción al jugar gratis desde el descarte; no se guarda un sobrante.
 18. [[Scrooge McDuck - Resourceful Miser desde The Black Cauldron|Scrooge McDuck - Resourceful Miser desde The Black Cauldron.md]]
 19. [[Woody - Town Sheriff permite cantar antes de cumplir la aventura obligatoria|Woody - Town Sheriff permite cantar antes de cumplir la aventura obligatoria.md]] **(NUEVO: ATTACK OF THE VINE)**
 20. [[Permisos adicionales para entintar se acumulan|Permisos adicionales para entintar se acumulan.md]] **(DISCORD 2026)**
@@ -408,6 +408,8 @@ Casos de reglas de torneo y correcciones aplicadas por los Lore Guides durante u
 ---
 
 ## 🔍 Búsqueda por temática
+
+- **Reducción y personaje gratis desde el descarte**: [[Reducciones de coste apiladas - Akood et Emuti y Grandmother Willow|Akood et Emuti y Circle of Life: jugar gratis consume la reducción]]
 
 - **Tod y retirada de daño sin chosen**: [[Tod e I'm Never Not by Your Side - elección pendiente de aclaración|I'm Never Not by Your Side: elección pendiente de aclaración]]
 
