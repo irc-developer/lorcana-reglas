@@ -1,6 +1,6 @@
 # ÍNDICE - Casos de ejemplo y aclaraciones (Carpeta 11)
 
-**Total de casos:** 268 | **Última actualización:** 16 de diciembre de 2026
+**Total de casos:** 268 | **Última actualización:** 21 de diciembre de 2026
 
 ---
 
@@ -102,7 +102,7 @@ Casos sobre movimiento de cartas entre zonas (mano, juego, descarte, bolsa, mazo
 Casos sobre pago de costes, requisitos y cómo se calculan.
 
 1. [[Agotar personaje varias veces|Agotar personaje varias veces.md]]
-2. [[Belle - Exceptional Writer no reduce la canción que canta|Belle - Exceptional Writer: descuento, cantar y agotarse]] — Singer 3 no canta coste 5 por la reducción; agotarse por costes o efectos dispara durante tu turno y la canción que canta Belle termina antes de generar el descuento. Pagar un coste alternativo sin tinta consume una reducción ya disponible.
+2. [[Belle - Exceptional Writer no reduce la canción que canta|Belle - Exceptional Writer: descuento, cantar y agotarse]] — Angel - Siren Singer no canta Above the Crowd por la reducción; puede jugarse por 3 de tinta. «Pay» no impide consumir el descuento al cantar; agotarse por costes o efectos dispara durante tu turno y la canción que canta Belle termina antes de generar el descuento. Pagar un coste alternativo sin tinta consume una reducción ya disponible.
 3. [[Cantar o jugar gratis cuenta como pagar 0 tinta|Cantar o jugar gratis cuenta como pagar 0 tinta.md]]
 4. [[Celia Mae no elige personaje si no paga el coste opcional|Celia Mae no elige personaje si no paga el coste opcional.md]] **(NUEVO: ATTACK OF THE VINE)**
 5. [[Christopher Robin no se incluye a sí mismo en mazos de otras tintas|Christopher Robin no se incluye a sí mismo en mazos de otras tintas.md]] **(NUEVO: ATTACK OF THE VINE)**
