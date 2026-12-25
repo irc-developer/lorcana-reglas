@@ -1,6 +1,6 @@
 # ÍNDICE - Casos de ejemplo y aclaraciones (Carpeta 11)
 
-**Total de casos:** 268 | **Última actualización:** 21 de diciembre de 2026
+**Total de casos:** 269 | **Última actualización:** 25 de diciembre de 2026
 
 ---
 
@@ -8,7 +8,7 @@
 
 > **(NUEVO: ATTACK OF THE VINE)** identifica los casos incorporados desde las *Set Release Notes: Attack of the Vine!*.
 
-### 11.0. Timing y Resolución (46 casos)
+### 11.0. Timing y Resolución (47 casos)
 
 Casos sobre el orden de resolución, timing de efectos y secuencia de resolución.
 
@@ -39,25 +39,26 @@ Casos sobre el orden de resolución, timing de efectos y secuencia de resolució
 25. [[Orden de resolución de habilidades entre Cursed Merfolk y Emerald Chromicon|Orden de resolución de habilidades entre Cursed Merfolk y Emerald Chromicon.md]]
 26. [[Orden de resolución en habilidades disparadas|Orden de resolución en habilidades disparadas.md]]
 27. [[Pocahontas & Meeko resuelve Welcome Return después de ganar lore|Pocahontas & Meeko resuelve Welcome Return después de ganar lore.md]] **(NUEVO: ATTACK OF THE VINE)**
-28. [[Prioridad entre jugador activo y no activo|Prioridad entre jugador activo y no activo.md]]
-29. [[Prophetic Vision no aplica la rama de lore si juegas la acción|Prophetic Vision no aplica la rama de lore si juegas la acción.md]] **(NUEVO: ATTACK OF THE VINE)**
-30. [[Qué pasa cuando se juegan dos cartas a la vez|Qué pasa cuando se juegan dos cartas a la vez.md]]
-31. [[Resolución parcial sin objetivo válido|Resolución parcial sin objetivo válido.md]]
-32. [[Restricciones a enderezar impuestas por habilidades disparadas|Restricciones a enderezar impuestas por habilidades disparadas.md]]
-33. [[The Leviathan con Circle of Life y conteo del descarte|The Leviathan con Circle of Life y conteo del descarte.md]]
-34. [[Three Arrows y Gopher - Resist permanece hasta el GSC|Three Arrows y Gopher - Resist permanece hasta el GSC.md]]
-35. [[Tod y The Horseman Strikes! - rechazar el destierro no elige personaje|Tod y The Horseman Strikes! - rechazar el destierro no elige personaje.md]]
-36. [[Volver atrás una jugada legal por cambio de plan|Volver atrás una jugada legal por cambio de plan.md]]
-37. [[Wasabi y Shere Khan - gota antes de resolver Twin Blades|Wasabi y Shere Khan - gota antes de resolver Twin Blades.md]]
-38. [[Woody - Helping a Friend resuelve las opciones en el orden impreso|Woody - Helping a Friend resuelve las opciones en el orden impreso.md]] **(NUEVO: ATTACK OF THE VINE)**
-39. [Woody y Buzz Coconut - descuento, nombres y orden del robo](<11.0. Timing y Resolución/Woody y Buzz Coconut - descuento, nombres y orden del robo.md>) — El robo dependiente del descuento ocurre antes de entrar; TO INFINITY… espera a terminar de jugar.
-40. [[World's Greatest Criminal Mind sin objetivo válido|World's Greatest Criminal Mind sin objetivo válido.md]]
-41. [[Milo - Scholar's Gambit, descartar y devolver personaje|Milo - Scholar's Gambit, descartar y devolver personaje.md]] **(DISCORD 2026)**
-42. [[Bambi - Ethereal Fawn y Dr. Bushroot - Evil Botanist en un desafío|Bambi - Ethereal Fawn y Dr. Bushroot - Evil Botanist en un desafío.md]]
-43. [[Minnie Mouse - Urban Visionary y las dos decisiones opcionales]]
-44. [[Madam Mim - Resourceful Trickster y las gotas usadas antes de entrar]]
-45. [[Thomas O'Malley - Savvy Vagabond, revelaciones y costes empatados]]
-46. [[Dodge! y Mickey - de quién es el próximo turno|Dodge! y Mickey - de quién es el próximo turno.md]] — «Tu próximo turno» remite a quien generó el efecto, también sobre un personaje rival.
+28. [Powerline - Megastar no ve la canción que lo juega](<11.0. Timing y Resolución/Powerline - Megastar no ve la canción que lo juega.md>) — Powerline necesita estar en juego cuando se juega la canción para disparar BACKUP SINGERS; entrar durante su resolución llega después.
+29. [[Prioridad entre jugador activo y no activo|Prioridad entre jugador activo y no activo.md]]
+30. [[Prophetic Vision no aplica la rama de lore si juegas la acción|Prophetic Vision no aplica la rama de lore si juegas la acción.md]] **(NUEVO: ATTACK OF THE VINE)**
+31. [[Qué pasa cuando se juegan dos cartas a la vez|Qué pasa cuando se juegan dos cartas a la vez.md]]
+32. [[Resolución parcial sin objetivo válido|Resolución parcial sin objetivo válido.md]]
+33. [[Restricciones a enderezar impuestas por habilidades disparadas|Restricciones a enderezar impuestas por habilidades disparadas.md]]
+34. [[The Leviathan con Circle of Life y conteo del descarte|The Leviathan con Circle of Life y conteo del descarte.md]]
+35. [[Three Arrows y Gopher - Resist permanece hasta el GSC|Three Arrows y Gopher - Resist permanece hasta el GSC.md]]
+36. [[Tod y The Horseman Strikes! - rechazar el destierro no elige personaje|Tod y The Horseman Strikes! - rechazar el destierro no elige personaje.md]]
+37. [[Volver atrás una jugada legal por cambio de plan|Volver atrás una jugada legal por cambio de plan.md]]
+38. [[Wasabi y Shere Khan - gota antes de resolver Twin Blades|Wasabi y Shere Khan - gota antes de resolver Twin Blades.md]]
+39. [[Woody - Helping a Friend resuelve las opciones en el orden impreso|Woody - Helping a Friend resuelve las opciones en el orden impreso.md]] **(NUEVO: ATTACK OF THE VINE)**
+40. [Woody y Buzz Coconut - descuento, nombres y orden del robo](<11.0. Timing y Resolución/Woody y Buzz Coconut - descuento, nombres y orden del robo.md>) — El robo dependiente del descuento ocurre antes de entrar; TO INFINITY… espera a terminar de jugar.
+41. [[World's Greatest Criminal Mind sin objetivo válido|World's Greatest Criminal Mind sin objetivo válido.md]]
+42. [[Milo - Scholar's Gambit, descartar y devolver personaje|Milo - Scholar's Gambit, descartar y devolver personaje.md]] **(DISCORD 2026)**
+43. [[Bambi - Ethereal Fawn y Dr. Bushroot - Evil Botanist en un desafío|Bambi - Ethereal Fawn y Dr. Bushroot - Evil Botanist en un desafío.md]]
+44. [[Minnie Mouse - Urban Visionary y las dos decisiones opcionales]]
+45. [[Madam Mim - Resourceful Trickster y las gotas usadas antes de entrar]]
+46. [[Thomas O'Malley - Savvy Vagabond, revelaciones y costes empatados]]
+47. [[Dodge! y Mickey - de quién es el próximo turno|Dodge! y Mickey - de quién es el próximo turno.md]] — «Tu próximo turno» remite a quien generó el efecto, también sobre un personaje rival.
 
 ---
 
@@ -395,15 +396,15 @@ Casos de reglas de torneo y correcciones aplicadas por los Lore Guides durante u
 
 | Categoría                        | Casos | % Total |
 | -------------------------------- | ----- | ------- |
-| **11.0 Timing y Resolución** | 46 | 17.2% |
+| **11.0 Timing y Resolución** | 47 | 17.5% |
 | **11.2 Zonas y Movimientos** | 29 | 10.8% |
 | **11.3 Costes y Requisitos** | 26 | 9.7% |
-| **11.4 Habilidades** | 38 | 14.2% |
-| **11.5 Keywords** | 24 | 9.0% |
+| **11.4 Habilidades** | 38 | 14.1% |
+| **11.5 Keywords** | 24 | 8.9% |
 | **11.6 Interacciones Complejas** | 69 | 25.7% |
 | **11.7 Dudas por desarrollar** | 7 | 2.6% |
 | **11.8 Correcciones de jugadas** | 29 | 10.8% |
-| **TOTAL** | **268** | **100%** |
+| **TOTAL** | **269** | **100%** |
 
 ---
 
@@ -488,6 +489,7 @@ Casos de reglas de torneo y correcciones aplicadas por los Lore Guides durante u
 - **Del mazo al descarte y condición secundaria**: [[Héctor Rivera - Worldwide Sensation sí dispara The Torn Corner|Mirar cartas con Héctor o The Cold Never Bothered Me no cambia su zona; The Torn Corner puede jugarse gratis con la foto en juego]]
 - **Elección dentro de un efecto opcional**: [[Tod y The Horseman Strikes! - rechazar el destierro no elige personaje|Rechazar «may» omite la elección y no dispara a Tod]]
 - **Mazo vacío y derrota al terminar el turno**: [[Derrota, timing mazo vacío|Un robo fallido no impide salvarse con FOOLS!; importa conservar cartas al final]]
+- **Entrar después de jugar la canción**: [[Powerline - Megastar no ve la canción que lo juega|Powerline recuperado con Circle of Life no genera BACKUP SINGERS]]
 - **Un disparo requiere un nuevo evento**: [[Fergus - Outpost Builder y Sleepy Hollow - The Bridge no forman un bucle|Recuperar Sleepy Hollow no repite la aventura ni el agotamiento de Fergus]]
 - **Cambio de zona con una habilidad pendiente**: [[Boo - Energetic Child destierra antes del daño del desafío|Boo y Scrooge: On the Move sigue en la bolsa, pero no recupera la carta desde el descarte]]
 - **Another / other**: [[Wasabi - Called into Battle y another chosen character|Wasabi y Rapunzel: otro personaje en juego]] | [[Roo - Hunny Rogue cuenta otra copia como another Hunny|Roo y otra copia]] | [[Three Arrows - no obliga a dañar a los tuyos|Three Arrows y la segunda elección opcional]]
