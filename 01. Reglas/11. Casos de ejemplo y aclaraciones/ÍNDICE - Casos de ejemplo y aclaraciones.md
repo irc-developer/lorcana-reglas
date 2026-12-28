@@ -1,6 +1,6 @@
 # ÍNDICE - Casos de ejemplo y aclaraciones (Carpeta 11)
 
-**Total de casos:** 269 | **Última actualización:** 25 de diciembre de 2026
+**Total de casos:** 270 | **Última actualización:** 28 de diciembre de 2026
 
 ---
 
@@ -131,48 +131,49 @@ Casos sobre pago de costes, requisitos y cómo se calculan.
 
 ---
 
-### 11.4. Habilidades (38 casos)
+### 11.4. Habilidades (39 casos)
 
 Casos sobre habilidades estáticas, disparadas y sus efectos.
 
 1. [[Aplicación de múltiples efectos de reemplazo (Escudos)|Aplicación de múltiples efectos de reemplazo (Escudos).md]]
 2. [[Ariel Ethereal Voice, boost y Beyond the Horizon|Ariel Ethereal Voice, boost y Beyond the Horizon.md]] — Strike A Good Match se resuelve antes del robo de Ariel; Mother Knows Best sobre la propia Ariel devuelve toda la pila y no permite robar.
-3. [[Cartas que al abandonar el juego hacen cosas|Cartas que al abandonar el juego hacen cosas.md]]
-4. [[Cheshire Cat - Inexplicable y el destino del daño|Cheshire Cat - Inexplicable y el destino del daño.md]]
-5. [[Efecto de Tiana al enderezar un personaje|Efecto de Tiana al enderezar un personaje.md]]
-6. [[Elsa's Ice Palace e Ice Artisan, orden de resolución desde bolsa|Elsa's Ice Palace e Ice Artisan, orden de resolución desde bolsa.md]]
-7. [[Enderezar un personaje|Enderezar un personaje.md]]
-8. [[Escudos (replacement) vs Resist|Escudos (replacement) vs Resist.md]]
-9. [[Ganar palabra clave cuando 'acción de turno'|Ganar palabra clave cuando 'acción de turno'.md]]
-10. [[Habilidades estáticas globales y zonas|Habilidades estáticas globales y zonas.md]] — Incluye Mickey Mouse - Amber Champion y por qué Never Too Far Apart no puede obtenerlo del mazo.
-11. [[Habilidades estáticas presentes en juego y sus interacciones|Habilidades estáticas presentes en juego y sus interacciones.md]]
-12. [[Habilidades que contienen 'they'|Habilidades que contienen 'they'.md]]
-13. [[Habilidades y sus efectos|Habilidades y sus efectos.md]]
-14. [[Heihei - Created by the Vine dispara por su propia clasificación|Heihei - Created by the Vine dispara por su propia clasificación.md]] **(NUEVO: ATTACK OF THE VINE)**
-15. [[Let The Storm Rage On sobre Angel - Experiment 624|Let The Storm Rage On sobre Angel - Experiment 624.md]]
-16. [[Merida - Steady Aim con Grab Your Sword y Ward|Merida - Steady Aim con Grab Your Sword y Ward.md]]
-17. [[Merida - Steady Aim y Resist|Merida - Steady Aim y Resist.md]]
-18. [[Merida - Wisp Conjurer entra ya agotada|Merida - Wisp Conjurer entra ya agotada.md]] **(NUEVO: ATTACK OF THE VINE)**
-19. [[Next Stop Olympus, dos copias y lores|Next Stop Olympus, dos copias y lores.md]]
-20. [[No poder ganar lore por efecto estático|No poder ganar lore por efecto estático.md]]
-21. [[One and Only compara el nombre sin la versión|One and Only compara el nombre sin la versión.md]] **(NUEVO: ATTACK OF THE VINE)**
-22. [[Performance Review y secado - cuando puedes agotar|Performance Review y secado - cuando puedes agotar.md]]
-23. [[Pocahontas – Following the Wind y el lore al questear|Pocahontas – Following the Wind y el lore al questear.md]]
-24. [[Rapunzel - dos escudos de Act of Kindness se consumen a la vez|Rapunzel - dos escudos de Act of Kindness se consumen a la vez.md]]
-25. [[Rapunzel - Ready for Adventure y Hydra - Deadly Serpent|Rapunzel - Ready for Adventure y Hydra - Deadly Serpent.md]]
-26. [[Roo - Hunny Rogue cuenta otra copia como another Hunny|Roo - Hunny Rogue cuenta otra copia como another Hunny.md]] **(NUEVO: ATTACK OF THE VINE)**
-27. [[Shift y Webby's Diary - diferencia entre encima y debajo|Shift y Webby's Diary - diferencia entre encima y debajo.md]]
-28. [[Tener una habilidad por otro personaje|Tener una habilidad por otro personaje.md]]
-29. [[The Black Cauldron - múltiples activaciones en un turno|The Black Cauldron - múltiples activaciones en un turno.md]]
-30. [[Uso de pronombres neutros en textos de cartas (they, their, them)|Uso de pronombres neutros en textos de cartas (they, their, them).md]]
-31. [[Wasabi - Called into Battle y another chosen character|Wasabi - Called into Battle y another chosen character.md]] — Incluye Rapunzel - Outgoing Artist: elegir otro personaje en juego y revelar una carta de la mano.
-32. [[Winnie the Pooh - Hunny Archmage cuenta otra copia como other Hunny|Winnie the Pooh - Hunny Archmage cuenta otra copia como other Hunny.md]] **(NUEVO: ATTACK OF THE VINE)**
-33. [[Winnie the Pooh & Piglet cuenta tipos de tinta diferentes|Winnie the Pooh & Piglet cuenta tipos de tinta diferentes.md]] **(NUEVO: ATTACK OF THE VINE)**
-34. [[With a Few Good Friends cuenta tipos de tinta y no símbolos|With a Few Good Friends cuenta tipos de tinta y no símbolos.md]] **(NUEVO: ATTACK OF THE VINE)**
-35. [[Bruno y equipos con varios nombres|Bruno y equipos con varios nombres.md]] **(DISCORD 2026)** — Merlin’s Wand conserva el nombre compartido: Peter Pan & Tinker Bell sí recibe el descuento; Tinker Bell individual no.
-36. [[Source of the Vine y responsabilidad de anunciar|Source of the Vine y responsabilidad de anunciar.md]] **(DISCORD 2026)**
-37. [[Jukebox requiere otra canción con el mismo nombre en el descarte]]
-38. [[Baymax y Higitus Figitus - reemplazo parcial y límites por evento]] — Kyle confirma una sola gota con las reglas actuales y anuncia un cambio futuro; rechazo opcional pendiente de aclaración.
+3. [Barley Lightfoot - Noble Paladin ante destierros masivos](<11.4. Habilidades/Barley Lightfoot - Noble Paladin ante destierros masivos.md>) — Reemplazo opcional: salva a otro personaje aunque Barley sea desterrado a la vez.
+4. [[Cartas que al abandonar el juego hacen cosas|Cartas que al abandonar el juego hacen cosas.md]]
+5. [[Cheshire Cat - Inexplicable y el destino del daño|Cheshire Cat - Inexplicable y el destino del daño.md]]
+6. [[Efecto de Tiana al enderezar un personaje|Efecto de Tiana al enderezar un personaje.md]]
+7. [[Elsa's Ice Palace e Ice Artisan, orden de resolución desde bolsa|Elsa's Ice Palace e Ice Artisan, orden de resolución desde bolsa.md]]
+8. [[Enderezar un personaje|Enderezar un personaje.md]]
+9. [[Escudos (replacement) vs Resist|Escudos (replacement) vs Resist.md]]
+10. [[Ganar palabra clave cuando 'acción de turno'|Ganar palabra clave cuando 'acción de turno'.md]]
+11. [[Habilidades estáticas globales y zonas|Habilidades estáticas globales y zonas.md]] — Incluye Mickey Mouse - Amber Champion y por qué Never Too Far Apart no puede obtenerlo del mazo.
+12. [[Habilidades estáticas presentes en juego y sus interacciones|Habilidades estáticas presentes en juego y sus interacciones.md]]
+13. [[Habilidades que contienen 'they'|Habilidades que contienen 'they'.md]]
+14. [[Habilidades y sus efectos|Habilidades y sus efectos.md]]
+15. [[Heihei - Created by the Vine dispara por su propia clasificación|Heihei - Created by the Vine dispara por su propia clasificación.md]] **(NUEVO: ATTACK OF THE VINE)**
+16. [[Let The Storm Rage On sobre Angel - Experiment 624|Let The Storm Rage On sobre Angel - Experiment 624.md]]
+17. [[Merida - Steady Aim con Grab Your Sword y Ward|Merida - Steady Aim con Grab Your Sword y Ward.md]]
+18. [[Merida - Steady Aim y Resist|Merida - Steady Aim y Resist.md]]
+19. [[Merida - Wisp Conjurer entra ya agotada|Merida - Wisp Conjurer entra ya agotada.md]] **(NUEVO: ATTACK OF THE VINE)**
+20. [[Next Stop Olympus, dos copias y lores|Next Stop Olympus, dos copias y lores.md]]
+21. [[No poder ganar lore por efecto estático|No poder ganar lore por efecto estático.md]]
+22. [[One and Only compara el nombre sin la versión|One and Only compara el nombre sin la versión.md]] **(NUEVO: ATTACK OF THE VINE)**
+23. [[Performance Review y secado - cuando puedes agotar|Performance Review y secado - cuando puedes agotar.md]]
+24. [[Pocahontas – Following the Wind y el lore al questear|Pocahontas – Following the Wind y el lore al questear.md]]
+25. [[Rapunzel - dos escudos de Act of Kindness se consumen a la vez|Rapunzel - dos escudos de Act of Kindness se consumen a la vez.md]]
+26. [[Rapunzel - Ready for Adventure y Hydra - Deadly Serpent|Rapunzel - Ready for Adventure y Hydra - Deadly Serpent.md]]
+27. [[Roo - Hunny Rogue cuenta otra copia como another Hunny|Roo - Hunny Rogue cuenta otra copia como another Hunny.md]] **(NUEVO: ATTACK OF THE VINE)**
+28. [[Shift y Webby's Diary - diferencia entre encima y debajo|Shift y Webby's Diary - diferencia entre encima y debajo.md]]
+29. [[Tener una habilidad por otro personaje|Tener una habilidad por otro personaje.md]]
+30. [[The Black Cauldron - múltiples activaciones en un turno|The Black Cauldron - múltiples activaciones en un turno.md]]
+31. [[Uso de pronombres neutros en textos de cartas (they, their, them)|Uso de pronombres neutros en textos de cartas (they, their, them).md]]
+32. [[Wasabi - Called into Battle y another chosen character|Wasabi - Called into Battle y another chosen character.md]] — Incluye Rapunzel - Outgoing Artist: elegir otro personaje en juego y revelar una carta de la mano.
+33. [[Winnie the Pooh - Hunny Archmage cuenta otra copia como other Hunny|Winnie the Pooh - Hunny Archmage cuenta otra copia como other Hunny.md]] **(NUEVO: ATTACK OF THE VINE)**
+34. [[Winnie the Pooh & Piglet cuenta tipos de tinta diferentes|Winnie the Pooh & Piglet cuenta tipos de tinta diferentes.md]] **(NUEVO: ATTACK OF THE VINE)**
+35. [[With a Few Good Friends cuenta tipos de tinta y no símbolos|With a Few Good Friends cuenta tipos de tinta y no símbolos.md]] **(NUEVO: ATTACK OF THE VINE)**
+36. [[Bruno y equipos con varios nombres|Bruno y equipos con varios nombres.md]] **(DISCORD 2026)** — Merlin’s Wand conserva el nombre compartido: Peter Pan & Tinker Bell sí recibe el descuento; Tinker Bell individual no.
+37. [[Source of the Vine y responsabilidad de anunciar|Source of the Vine y responsabilidad de anunciar.md]] **(DISCORD 2026)**
+38. [[Jukebox requiere otra canción con el mismo nombre en el descarte]]
+39. [[Baymax y Higitus Figitus - reemplazo parcial y límites por evento]] — Kyle confirma una sola gota con las reglas actuales y anuncia un cambio futuro; rechazo opcional pendiente de aclaración.
 
 ---
 
@@ -396,15 +397,15 @@ Casos de reglas de torneo y correcciones aplicadas por los Lore Guides durante u
 
 | Categoría                        | Casos | % Total |
 | -------------------------------- | ----- | ------- |
-| **11.0 Timing y Resolución** | 47 | 17.5% |
-| **11.2 Zonas y Movimientos** | 29 | 10.8% |
-| **11.3 Costes y Requisitos** | 26 | 9.7% |
-| **11.4 Habilidades** | 38 | 14.1% |
+| **11.0 Timing y Resolución** | 47 | 17.4% |
+| **11.2 Zonas y Movimientos** | 29 | 10.7% |
+| **11.3 Costes y Requisitos** | 26 | 9.6% |
+| **11.4 Habilidades** | 39 | 14.4% |
 | **11.5 Keywords** | 24 | 8.9% |
-| **11.6 Interacciones Complejas** | 69 | 25.7% |
+| **11.6 Interacciones Complejas** | 69 | 25.6% |
 | **11.7 Dudas por desarrollar** | 7 | 2.6% |
-| **11.8 Correcciones de jugadas** | 29 | 10.8% |
-| **TOTAL** | **269** | **100%** |
+| **11.8 Correcciones de jugadas** | 29 | 10.7% |
+| **TOTAL** | **270** | **100%** |
 
 ---
 
@@ -431,6 +432,7 @@ Casos de reglas de torneo y correcciones aplicadas por los Lore Guides durante u
 - **Moana y Princesas preparadas**: [[Aclaraciones de Fabled|WE CAN FIX IT solo restringe al grupo de Princesas agotadas que prepara]]
 - **Gotas de tinta y dados**: [[Gotas de tinta - dados y representación de contadores|Representación física y separación del daño]]
 - **Wasabi y Shere Khan**: [[Wasabi y Shere Khan - gota antes de resolver Twin Blades|La gota puede elevar Twin Blades a 6 si Wasabi sigue en juego]]
+- **Barley Lightfoot - Noble Paladin**: [[Barley Lightfoot - Noble Paladin ante destierros masivos|Puede salvar a otro personaje de Be Prepared y Raging Storm mediante un reemplazo]]
 - **Baymax e Higitus Figitus**: [[Baymax y Higitus Figitus - reemplazo parcial y límites por evento|Una sola gota: aclaración oficial de Kyle y cambio futuro anunciado]]
 - **Jessie e Intimidation Tactics**: [[Disparar habilidades mientras se resuelve una carta|La reducción de Fuerza espera a que termine la acción]]
 - **Merlin’s Wand y equipos**: [[Bruno y equipos con varios nombres|El descuento sigue el nombre compartido al revelar las dos cartas]]
