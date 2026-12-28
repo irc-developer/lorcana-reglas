@@ -24,15 +24,17 @@ La protección se comprueba **antes de que ocurra el evento**, cuando Barley tod
 
 Por ejemplo, si controlas a Barley y otros dos personajes, puedes salvar a uno de esos dos. El otro y Barley van al descarte. **No puedes repetir el mismo reemplazo para salvar al segundo personaje dentro de esa resolución**: la resolución completa es un evento y cada reemplazo solo puede aplicarse una vez a él.
 
-### Dos copias de Barley no salvan a dos personajes del mismo evento
+### Dos copias: identidad del reemplazo pendiente de aclaración
 
-**No. Aunque controles dos Barley, solo puedes aplicar una instancia de HEROIC SACRIFICE a ese destierro masivo.** Cada copia aporta una instancia del mismo efecto de reemplazo, y CR 6.5.8 impide aplicar dos o más instancias del mismo reemplazo al mismo evento. Tú eliges cuál aplicar.
+**Las referencias citadas no permiten confirmar si dos Barley pueden salvar a dos personajes del mismo destierro masivo.** La cuestión decisiva es si los reemplazos de ambas copias cuentan como instancias del mismo efecto o como efectos distintos.
 
-La resolución de Be Prepared o Raging Storm constituye un único evento; no es un evento distinto por cada personaje afectado. El límite de CR 6.5.5 impide repetir un reemplazo ya aplicado, y el de CR 6.5.8 impide acumularlo mediante copias adicionales.
+CR 6.5.5 impide que un reemplazo ya aplicado vuelva a aplicarse al mismo evento. CR 6.5.7 permite aplicar reemplazos distintos al evento modificado. CR 6.5.8 impide aplicar varias instancias del mismo reemplazo, pero no define expresamente cómo clasificar dos habilidades idénticas procedentes de cartas distintas en esta situación.
 
-Si tienes dos Barley y otros dos personajes, puedes usar una copia para salvar a uno de esos otros personajes. Ambos Barley y el personaje restante son desterrados.
+El ejemplo oficial de CR 6.5.8 usa **una sola Rapunzel** que, al resolverse dos veces su habilidad, crea dos protecciones sobre **el mismo Flounder**. Ese ejemplo no trata dos fuentes distintas que sustituyen el destierro de personajes diferentes.
 
-**También puedes usar un Barley para salvar al otro**, porque es otro personaje tuyo. En ese caso, el Barley protegido permanece en juego sin daño; la copia que aplica el reemplazo y los demás personajes son desterrados. Las dos copias no pueden salvarse mutuamente en ese mismo evento.
+Cada Barley tiene su propia habilidad y «this character» se refiere a la copia que la genera. Tener fuentes distintas no basta por sí solo para resolver la clasificación; compartir el texto impreso tampoco justifica automáticamente equiparar sus efectos en este caso. **Hace falta una aclaración sobre esa identidad para concluir si ambas copias pueden proteger a un personaje cada una.** No se presenta como confirmado ni el límite de un personaje entre ambas copias ni la posibilidad de salvar a dos.
+
+Sí puedes usar **un solo reemplazo** para que un Barley salve al otro: la segunda copia es otro personaje tuyo. Esa posibilidad no exige acumular los reemplazos de ambas copias.
 
 ### Límites de la protección
 
@@ -54,7 +56,7 @@ Si tienes dos Barley y otros dos personajes, puedes usar una copia para salvar a
 ### Fuentes oficiales
 
 - [Comprehensive Rules 2.3.0, pp. 26–28](https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=26): opcionalidad, «other» y duración «during»; reglas 6.1.4, 6.1.6 y 6.1.13.1.
-- [Comprehensive Rules 2.3.0, pp. 30–34](https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=30): habilidades disparadas y estáticas; reemplazos y límite por evento; reglas 6.2.2–6.2.3, 6.4.1 y 6.5.1–6.5.5 y 6.5.8.
+- [Comprehensive Rules 2.3.0, pp. 30–34](https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=30): habilidades disparadas y estáticas; reemplazos y límite por evento; reglas 6.2.2–6.2.3, 6.4.1, 6.5.1–6.5.5 y 6.5.7–6.5.8.
 - [Comprehensive Rules 2.3.0, p. 40](https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=40): los disparos esperan a que termine el efecto en resolución; regla 7.7.3.1.
 
 ---

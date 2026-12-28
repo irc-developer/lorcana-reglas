@@ -137,7 +137,7 @@ Casos sobre habilidades estáticas, disparadas y sus efectos.
 
 1. [[Aplicación de múltiples efectos de reemplazo (Escudos)|Aplicación de múltiples efectos de reemplazo (Escudos).md]]
 2. [[Ariel Ethereal Voice, boost y Beyond the Horizon|Ariel Ethereal Voice, boost y Beyond the Horizon.md]] — Strike A Good Match se resuelve antes del robo de Ariel; Mother Knows Best sobre la propia Ariel devuelve toda la pila y no permite robar.
-3. [Barley Lightfoot - Noble Paladin ante destierros masivos](<11.4. Habilidades/Barley Lightfoot - Noble Paladin ante destierros masivos.md>) — Salva a un personaje aunque Barley sea desterrado a la vez; dos copias no permiten salvar a dos del mismo evento.
+3. [Barley Lightfoot - Noble Paladin ante destierros masivos](<11.4. Habilidades/Barley Lightfoot - Noble Paladin ante destierros masivos.md>) — Una copia salva a otro personaje; con dos copias queda pendiente aclarar si sus reemplazos cuentan como el mismo efecto.
 4. [[Cartas que al abandonar el juego hacen cosas|Cartas que al abandonar el juego hacen cosas.md]]
 5. [[Cheshire Cat - Inexplicable y el destino del daño|Cheshire Cat - Inexplicable y el destino del daño.md]]
 6. [[Efecto de Tiana al enderezar un personaje|Efecto de Tiana al enderezar un personaje.md]]
@@ -432,7 +432,7 @@ Casos de reglas de torneo y correcciones aplicadas por los Lore Guides durante u
 - **Moana y Princesas preparadas**: [[Aclaraciones de Fabled|WE CAN FIX IT solo restringe al grupo de Princesas agotadas que prepara]]
 - **Gotas de tinta y dados**: [[Gotas de tinta - dados y representación de contadores|Representación física y separación del daño]]
 - **Wasabi y Shere Khan**: [[Wasabi y Shere Khan - gota antes de resolver Twin Blades|La gota puede elevar Twin Blades a 6 si Wasabi sigue en juego]]
-- **Barley Lightfoot - Noble Paladin**: [[Barley Lightfoot - Noble Paladin ante destierros masivos|Un solo personaje salvado de Be Prepared o Raging Storm, incluso con dos Barley]]
+- **Barley Lightfoot - Noble Paladin**: [[Barley Lightfoot - Noble Paladin ante destierros masivos|Reemplazo de destierro; identidad de los efectos de dos copias pendiente de aclaración]]
 - **Baymax e Higitus Figitus**: [[Baymax y Higitus Figitus - reemplazo parcial y límites por evento|Una sola gota: aclaración oficial de Kyle y cambio futuro anunciado]]
 - **Jessie e Intimidation Tactics**: [[Disparar habilidades mientras se resuelve una carta|La reducción de Fuerza espera a que termine la acción]]
 - **Merlin’s Wand y equipos**: [[Bruno y equipos con varios nombres|El descuento sigue el nombre compartido al revelar las dos cartas]]
