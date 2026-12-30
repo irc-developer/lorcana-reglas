@@ -3892,6 +3892,20 @@
       "imagen": "https://cards.lorcast.io/card/digital/large/crd_0599c55386a649bb9af21a906ed52db5.avif?1755540585",
       "obtenido": "2026-12-15",
       "estado": "resuelto"
+    },
+    "02. Listado de Cartas/Set 12 - Wilds Unknown.md#Luisa Madrigal - Pushing Through": {
+      "archivo_local": "02. Listado de Cartas/Set 12 - Wilds Unknown.md",
+      "epigrafe": "Luisa Madrigal - Pushing Through",
+      "ficha_verificada": "Luisa Madrigal - Pushing Through",
+      "nombre": "Luisa Madrigal",
+      "version": "Pushing Through",
+      "set": "12",
+      "numero": "62",
+      "idioma": "en",
+      "id": "crd_e3a969791b0146e9af4d258746a3289f",
+      "imagen": "https://cards.lorcast.io/card/digital/large/crd_e3a969791b0146e9af4d258746a3289f.avif?1777687403",
+      "obtenido": "2026-12-30",
+      "estado": "resuelto"
     }
   }
 }

@@ -238,7 +238,7 @@ Casos que involucran múltiples cartas, combinaciones complejas y escenarios ava
 24. [[John Smith - Education or Elimination|John Smith - Education or Elimination.md]] **(DISCORD 2026)**
 25. [[Lady - Miss Park Avenue shift|Lady - Miss Park Avenue shift.md]] — La carta inferior ve jugar la superior por CR 4.3.4.2; disparo pendiente y texto no heredado.
 26. [[Legalidad de cartas firmadas|Legalidad de cartas firmadas.md]]
-27. [[Luisa Madrigal - I Can Take It, condición Then-if y GSC|Luisa Madrigal - I Can Take It, condición Then-if y GSC.md]]
+27. [[Luisa Madrigal - I Can Take It, condición Then-if y GSC|Luisa Madrigal - I Can Take It, condición Then-if y GSC.md]] — Incluye Pushing Through y un rival con Ward: daño conservado y destierro si es letal.
 28. [[Luisa Madrigal - I Can Take It, llega a 4 daños y no se destierra|Luisa Madrigal - I Can Take It, llega a 4 daños y no se destierra.md]]
 29. [[Luisa Madrigal - No Pressure y Casa Madrigal - Courtyard|Luisa Madrigal - No Pressure y Casa Madrigal - Courtyard.md]]
 30. [[Merida frente a Lilo y Rapunzel - infligir daño no es recibir daño|Merida frente a Lilo y Rapunzel - infligir daño no es recibir daño.md]]

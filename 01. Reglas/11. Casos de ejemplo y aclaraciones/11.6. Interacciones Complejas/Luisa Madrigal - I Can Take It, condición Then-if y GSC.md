@@ -1,10 +1,12 @@
 ## ❓ Duda
 
-**Luisa Madrigal – Confident Climber** (Wilds Unknown) tiene la habilidad activada:
+[Luisa Madrigal - Confident Climber](https://cards.lorcast.io/card/digital/large/crd_46ca002a8945440398b20c8e4ad6b6eb.avif?1777687396) (Wilds Unknown) tiene la habilidad activada:
 
 > **I CAN TAKE IT** 1{I} – Move up to 1 damage from chosen character of yours to this character. Then, if this character has 3 or more damage, move all damage from this character to chosen opposing character.
 
 ¿Cómo funciona exactamente esta habilidad y qué ocurre en las casuísticas habituales: mover 0 o 1 daño, alcanzar 3 daños, alcanzar daño letal, no tener personaje rival disponible, interactuar con Resist o generar habilidades por daño?
+
+En particular, si muevo 1 daño desde **Luisa Madrigal - Pushing Through** a Confident Climber y el único personaje rival es un Milo con **Protección (Ward)**, ¿se queda el daño en Confident Climber? ¿Sobrevive si alcanza 4 daños?
 
 ---
 
@@ -21,6 +23,12 @@ El **GSC** no ocurre entre ambas instrucciones, sino **después** de que toda la
 Además, el daño movido al personaje rival **sí cuenta como daño recibido**, pero **no** como daño infligido a efectos de **Resist**, así que Resist no lo reduce.
 
 El punto clave con **Ward** es este: **Ward no impide activar la habilidad**. Lo único que impide es **elegir** esa carta cuando la segunda instrucción llega a resolverse. Por tanto, puedes anunciar y pagar **I Can Take It** aunque el único personaje rival tenga Ward; simplemente, si Luisa llega a la segunda instrucción y sigue sin existir un personaje rival legal que puedas elegir, esa parte no hará nada.
+
+### Mover daño desde Pushing Through sin un rival que pueda elegirse
+
+Si mueves 1 daño desde [Luisa Madrigal - Pushing Through](https://cards.lorcast.io/card/digital/large/crd_e3a969791b0146e9af4d258746a3289f.avif?1777687403) a Confident Climber y el único personaje rival es un Milo que tiene **Protección (Ward)**, el primer movimiento se realiza normalmente. Si Confident Climber queda con 3 o más daños, la segunda instrucción no puede moverlos a Milo: no hay ningún personaje rival legal que elegir. El daño permanece sobre Confident Climber; no se devuelve a Pushing Through ni se retira por faltar un destino.
+
+Con su **Voluntad de 4**, si Confident Climber pasa de **2 a 3 daños**, permanece en juego con esos 3 daños. Si pasa de **3 a 4 daños**, conserva los 4 y **se destierra en el chequeo de estado posterior a la resolución**. Si su Voluntad está modificada, se compara el daño con su Voluntad actual. La habilidad termina de resolverse: el movimiento al rival no queda pendiente para cuando aparezca un personaje que pueda elegirse.
 
 ---
 
@@ -84,8 +92,15 @@ flowchart TD
 - [[01. Reglas/11. Casos de ejemplo y aclaraciones/11.5. Keywords/El uso de Then|El uso de Then]]
 - [[01. Reglas/11. Casos de ejemplo y aclaraciones/11.6. Interacciones Complejas/Luisa Madrigal - No Pressure y Casa Madrigal - Courtyard|El chequeo entre dos disparos: por qué una curación posterior puede llegar tarde]]
 
+### Fuentes oficiales
+
+- **Comprehensive Rules 2.3.0**, §§ 1.2.3 y 1.7.7: resolver tanto como sea posible cuando no hay una elección legal; §§ 4.4.3–4.4.4 y 6.1.3: pagar la habilidad y hacer las elecciones al resolver.
+- [Comprehensive Rules 2.3.0, §§ 1.8.1, 1.8.1.4 y 1.8.5, pp. 6–7](https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=6): momento del chequeo, destierro por daño letal y ejemplo oficial de I Can Take It.
+- [Comprehensive Rules 2.3.0, §§ 1.9.2.4 y 1.9.3, p. 7](https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=7): mover y recibir daño; §§ 6.1.2, 6.7.2.3 y 6.7.4–6.7.5: instrucciones en orden, disparos y chequeo posterior.
+- **Comprehensive Rules 2.3.0**, §§ 8.8.3 y 8.15.1: Resist no reduce el daño movido y Ward impide que un oponente elija la carta al resolver un efecto.
+
 ---
 
 ## 🏷️ Tags
 
-#gsc #activated-ability #move-damage #resist #resolution #timing
+#gsc #activated-ability #move-damage #resist #resolution #timing #ward
