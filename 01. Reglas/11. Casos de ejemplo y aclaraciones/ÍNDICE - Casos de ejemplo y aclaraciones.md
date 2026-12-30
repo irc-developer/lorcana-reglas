@@ -1,6 +1,6 @@
 # ÍNDICE - Casos de ejemplo y aclaraciones (Carpeta 11)
 
-**Total de casos:** 270 | **Última actualización:** 28 de diciembre de 2026
+**Total de casos:** 270 | **Última actualización:** 30 de diciembre de 2026
 
 ---
 
@@ -45,7 +45,7 @@ Casos sobre el orden de resolución, timing de efectos y secuencia de resolució
 31. [[Qué pasa cuando se juegan dos cartas a la vez|Qué pasa cuando se juegan dos cartas a la vez.md]]
 32. [[Resolución parcial sin objetivo válido|Resolución parcial sin objetivo válido.md]]
 33. [[Restricciones a enderezar impuestas por habilidades disparadas|Restricciones a enderezar impuestas por habilidades disparadas.md]]
-34. [[The Leviathan con Circle of Life y conteo del descarte|The Leviathan con Circle of Life y conteo del descarte.md]]
+34. [[The Leviathan con Circle of Life y conteo del descarte|The Leviathan con Circle of Life y conteo del descarte.md]] — Incluye Rivera Family Photo y dos The Torn Corner: ambas entradas cuentan aunque juegues los objetos desde el descarte.
 35. [[Three Arrows y Gopher - Resist permanece hasta el GSC|Three Arrows y Gopher - Resist permanece hasta el GSC.md]]
 36. [[Tod y The Horseman Strikes! - rechazar el destierro no elige personaje|Tod y The Horseman Strikes! - rechazar el destierro no elige personaje.md]]
 37. [[Volver atrás una jugada legal por cambio de plan|Volver atrás una jugada legal por cambio de plan.md]]
