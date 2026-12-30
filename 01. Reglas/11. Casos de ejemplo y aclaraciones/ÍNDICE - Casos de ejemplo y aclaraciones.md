@@ -262,7 +262,7 @@ Casos que involucran múltiples cartas, combinaciones complejas y escenarios ava
 48. [[Cartas en idiomas extranjeros en torneos|Cartas en idiomas extranjeros en torneos.md]]
 49. [[Fichas de recordatorio sobre el mazo|Fichas de recordatorio sobre el mazo.md]]
 50. [[Lyle Tiberius Rourke y Rapunzel & Flynn Rider|Lyle Tiberius Rourke y Rapunzel & Flynn Rider.md]]
-51. [[Retro Evolution Device y mano privada|Retro Evolution Device y mano privada.md]]
+51. [[Retro Evolution Device y mano privada|Retro Evolution Device y mano privada.md]] — Compara el coste impreso: el descuento de Olaf no cambia el límite del objeto.
 52. [[Set Championship con 65 jugadores o más|Set Championship con 65 jugadores o más.md]]
 53. [[Legalidad y prohibiciones - fuente oficial vigente|Legalidad y prohibiciones - fuente oficial vigente.md]] **(DISCORD 2026)**
 54. [[Wilds Unknown - sets legales según anuncio del evento|Wilds Unknown - sets legales según anuncio del evento.md]] **(DISCORD 2026)**

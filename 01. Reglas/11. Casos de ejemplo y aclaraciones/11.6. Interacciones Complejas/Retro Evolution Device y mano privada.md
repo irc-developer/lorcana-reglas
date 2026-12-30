@@ -18,11 +18,15 @@ Esto no es lo mismo que iniciar una acción de turno ilegal para jugar una carta
 
 ### Wiki de Lorcana
 
+- [[01. Reglas/1. Principios generales/1.5 Costes (Costs)|Coste impreso y modificadores de pago]]
+
 - [[01. Reglas/6. Habilidades, efectos y resolución (abilities, effects, and resolving)/6.3. Habilidades Activadas (Activated Abilities)|Cuándo pueden usarse las habilidades activadas]]
 - [[01. Reglas/6. Habilidades, efectos y resolución (abilities, effects, and resolving)/6.7. Resolución de Cartas y Efectos (Resolving Cards and Effects)|Resolver las instrucciones y esperar antes de resolver nuevos disparos]]
 - [[01. Reglas/7. Zonas (Zones)/7.1. General|Zonas públicas y privadas de cada jugador]]
 - [[01. Reglas/7. Zonas (Zones)/7.3. Mano (Hand)|Privacidad de las cartas de la mano]]
 - [[01. Reglas/11. Casos de ejemplo y aclaraciones/11.3. Costes y Requisitos/Jugar un personaje gratis no permite usar Shift|Jugar un personaje gratis no permite usar Shift]]
+
+- [[01. Reglas/11. Casos de ejemplo y aclaraciones/11.3. Costes y Requisitos/Jugar una carta con shift reduciendo su coste (incluso gratis)|Cuándo se puede usar Shift con un descuento]]
 
 ### Cartas citadas
 
@@ -30,7 +34,7 @@ Esto no es lo mismo que iniciar una acción de turno ilegal para jugar una carta
 
 ### Fuentes oficiales
 
-- [Comprehensive Rules 2.3.0](https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf), reglas 4.4, 6.7.2.3, 7.1.2, 7.1.4 y 7.3.2.
+- [Comprehensive Rules 2.3.0](https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf), reglas 1.5.1 y 1.5.4 (coste impreso y modificadores de pago), 4.3.2.2 (jugar gratis), 4.4, 6.7.2.3, 7.1.2, 7.1.4 y 7.3.2.
 
 ---
 
@@ -52,7 +56,11 @@ La instrucción de [Retro Evolution Device](https://cards.lorcast.io/card/digita
 
 Si el personaje desterrado tenía coste 5, los costes válidos son **5, 6 o 7**. Un personaje de coste 4 no es legal para esa instrucción: es un coste inferior, no un coste «hasta 2 más».
 
-La comparación se hace con el coste que indica la carta que se está intentando jugar, aplicando las reglas y modificadores que correspondan a ese efecto. Una reducción posterior puede cambiar cuánto se paga, pero no convierte en válido un personaje cuyo coste no entra en el límite de la habilidad.
+### ¿Sirve el descuento de Olaf?
+
+**Si destierras un personaje de coste 3, el límite es 5 y Olaf queda fuera.** [Olaf - Snowman of Action](https://cards.lorcast.io/card/digital/large/crd_22e26220f81745b394485c0cb6ef2c2d.avif?1770259748) tiene coste impreso 9. Con cuatro acciones en tu descarte, ABOUT TIME! hace que pagues 5 de tinta si lo juegas por su coste de tinta. El objeto compara los costes impresos de los dos personajes, así que para llegar a 9 necesitas desterrar uno de coste al menos 7.
+
+Si destierras un personaje de coste 7, puedes jugar a Olaf gratis con el objeto aunque tengas cero acciones en el descarte. La tinta que pagas para activar el objeto sigue formando parte del coste de la habilidad.
 
 ---
 
@@ -66,8 +74,6 @@ Por tanto:
 - RED no permite colocar ese personaje encima de otro usando Shift.
 - Una reducción que lleve un coste de Shift a 0 sí conserva Shift, pero solo cuando el jugador ha elegido jugar la carta usando Shift desde el principio.
 - Un efecto de reemplazo no crea por sí solo una autorización para combinar dos costes alternativos.
-
-Véase [[Jugar un personaje gratis no permite usar Shift]] y [[Jugar una carta con shift reduciendo su coste (incluso gratis)|Jugar una carta con Shift reduciendo su coste]].
 
 ---
 
