@@ -12,6 +12,8 @@ Si [Powerline - World's Greatest Rock Star](https://cards.lorcast.io/card/digita
 
 Si [Kristoff's Lute](https://cards.lorcast.io/card/digital/large/crd_ec94f5c4a31b40c99f5b421ac7dd3acf.avif?1770259798) revela una canción en la parte superior del mazo, ¿puede jugarse cantándola en vez de pagar su coste de tinta?
 
+Si tienes dos copias de [Sudden Chill](https://cards.lorcast.io/card/digital/large/crd_541fd75946914a688a54b5fc5f1d966d.avif?1755540720) en el descarte y juegas una de ellas con **NUMBER ONE HIT** de Max, ¿puedes devolver la otra copia a tu mano al jugar a [Aurora - Delightful Musician](https://cards.lorcast.io/card/digital/large/crd_cf9e33084f684d58a059e96bd7c83c09.avif?1790278515) ese mismo turno?
+
 ---
 
 ## ✅ Respuesta
@@ -34,6 +36,11 @@ Un permiso que diga «como si estuviera en tu mano», como el del caso D, es dif
 ### Caso D — **Sí**
 [Kristoff's Lute](https://cards.lorcast.io/card/digital/large/crd_ec94f5c4a31b40c99f5b421ac7dd3acf.avif?1770259798) dice: "Reveal the top card of your deck. You may play it as if it were in your hand. Otherwise, put it in your discard." Si la carta revelada es una canción, la juegas siguiendo el procedimiento normal de jugar una carta, y en ese proceso puedes elegir un coste alternativo legal. Cantar una canción es un coste alternativo, así que puedes cantarla si cumples sus requisitos normales. Si no puedes pagar ningún coste legal para jugarla, no puedes jugarla y va al descarte por la instrucción de la propia habilidad.
 
+### Caso E — **No**
+Al resolver **MELODIC REFRAIN**, Aurora solo puede devolver una carta de canción de coste 3 o menos que hayas jugado ese turno y que esté en tu descarte. Sudden Chill cuesta 2. La copia que jugaste con Max acaba en el fondo del mazo tras resolver su efecto. La segunda copia sigue en el descarte y, si no la jugaste también este turno, queda fuera de lo que Aurora puede devolver.
+
+Si Aurora sigue en juego al final del turno, **JOYOUS RECEPTION** sí te da 1 de lore al resolverse. Para esa habilidad basta con haber jugado una canción ese turno, aunque haya acabado en el mazo.
+
 ---
 
 ## 📘 Referencias
@@ -53,6 +60,8 @@ Un permiso que diga «como si estuviera en tu mano», como el del caso D, es dif
 ### Fuentes oficiales
 
 - [Comprehensive Rules 2.3.0, pp. 12–13](https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=12), reglas 3.4.1.1 y 4.3.3.2, y [pp. 30–33](https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=30), reglas 6.2.4 y 6.5.4.
+- [Galería oficial de Disney Lorcana](https://cards.disneylorcana.com/en-US/), Max Goof - Chart Topper (9/77), Sudden Chill (9/95) y Aurora - Delightful Musician (14/19).
+- [Comprehensive Rules 2.3.0, pp. 27–28, §§ 6.1.11–6.1.11.1](https://files.disneylorcana.com/CRUpdate_EN_Oct-2026.pdf#page=27), ejemplo de Ursula sobre la identidad de una canción en el descarte.
 
 ---
 

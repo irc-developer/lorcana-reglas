@@ -1,6 +1,6 @@
 # ÍNDICE - Casos de ejemplo y aclaraciones (Carpeta 11)
 
-**Total de casos:** 270 | **Última actualización:** 30 de diciembre de 2026
+**Total de casos:** 270 | **Última actualización:** 31 de diciembre de 2026
 
 ---
 
@@ -212,7 +212,7 @@ Casos sobre palabras clave específicas de Lorcana.
 
 Casos que involucran múltiples cartas, combinaciones complejas y escenarios avanzados.
 
-1. [[Acción jugada debido a un efecto de otra carta|Acción jugada debido a un efecto de otra carta.md]] — Incluye Max Goof y el conteo del descarte de Milo.
+1. [[Acción jugada debido a un efecto de otra carta|Acción jugada debido a un efecto de otra carta.md]] — Incluye cómo Max Goof afecta a Milo y qué canción puede recuperar Aurora.
 2. [[Cálculo de fuerza con Tiana y Desafiador|Cálculo de fuerza con Tiana y Desafiador.md]]
 3. [[Carta multicolor cumple efectos de uno de sus colores|Carta multicolor cumple efectos de uno de sus colores.md]]
 4. [[Cinderella - Dream Come True y múltiples princesas|Cinderella - Dream Come True y múltiples princesas.md]] — Incluye Unintentional Icon: Shift no conserva la habilidad de final de turno de la carta inferior.
