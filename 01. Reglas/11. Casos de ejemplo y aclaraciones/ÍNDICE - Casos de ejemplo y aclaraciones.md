@@ -137,7 +137,7 @@ Casos sobre habilidades estáticas, disparadas y sus efectos.
 
 1. [[Aplicación de múltiples efectos de reemplazo (Escudos)|Aplicación de múltiples efectos de reemplazo (Escudos).md]]
 2. [[Ariel Ethereal Voice, boost y Beyond the Horizon|Ariel Ethereal Voice, boost y Beyond the Horizon.md]] — Strike A Good Match se resuelve antes del robo de Ariel; Mother Knows Best sobre la propia Ariel devuelve toda la pila y no permite robar.
-3. [[Barley Lightfoot - Inspiring Paladin y destierro de un personaje con Boost|Barley Lightfoot - Inspiring Paladin y destierro de un personaje con Boost.md]] — La carta de Boost que va al descarte con el personaje dispara el robo de Barley.
+3. [[Barley Lightfoot - Inspiring Paladin y destierro de un personaje con Boost|Barley Lightfoot - Inspiring Paladin y destierro de un personaje con Boost.md]] — Barley puede robar por las cartas de debajo que van al descarte con Raging Storm, aunque él también sea desterrado.
 4. [Barley Lightfoot - Noble Paladin ante destierros masivos](<11.4. Habilidades/Barley Lightfoot - Noble Paladin ante destierros masivos.md>) — Una copia salva a otro personaje; con dos copias queda pendiente aclarar si sus reemplazos cuentan como el mismo efecto.
 5. [[Cartas que al abandonar el juego hacen cosas|Cartas que al abandonar el juego hacen cosas.md]]
 6. [[Cheshire Cat - Inexplicable y el destino del daño|Cheshire Cat - Inexplicable y el destino del daño.md]]
