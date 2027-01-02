@@ -3920,6 +3920,20 @@
       "imagen": "https://cards.lorcast.io/card/digital/large/crd_e3a969791b0146e9af4d258746a3289f.avif?1777687403",
       "obtenido": "2026-12-30",
       "estado": "resuelto"
+    },
+    "02. Listado de Cartas/Set 7 - Archazia''s Island.md#Donald Duck - Flustered Sorcerer": {
+      "archivo_local": "02. Listado de Cartas/Set 7 - Archazia''s Island.md",
+      "epigrafe": "Donald Duck - Flustered Sorcerer",
+      "ficha_verificada": "Donald Duck - Flustered Sorcerer",
+      "nombre": "Donald Duck",
+      "version": "Flustered Sorcerer",
+      "set": "7",
+      "numero": "73",
+      "idioma": "en",
+      "id": "crd_a776c58f579148a7b4e6944fb3d9f12e",
+      "imagen": "https://cards.lorcast.io/card/digital/large/crd_a776c58f579148a7b4e6944fb3d9f12e.avif?1740589388",
+      "obtenido": "2027-01-02",
+      "estado": "resuelto"
     }
   }
 }

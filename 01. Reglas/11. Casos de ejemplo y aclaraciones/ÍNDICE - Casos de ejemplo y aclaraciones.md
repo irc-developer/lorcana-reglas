@@ -1,6 +1,6 @@
 # ÍNDICE - Casos de ejemplo y aclaraciones (Carpeta 11)
 
-**Total de casos:** 271 | **Última actualización:** 1 de enero de 2027
+**Total de casos:** 273 | **Última actualización:** 2 de enero de 2027
 
 ---
 
@@ -8,7 +8,7 @@
 
 > **(NUEVO: ATTACK OF THE VINE)** identifica los casos incorporados desde las *Set Release Notes: Attack of the Vine!*.
 
-### 11.0. Timing y Resolución (47 casos)
+### 11.0. Timing y Resolución (48 casos)
 
 Casos sobre el orden de resolución, timing de efectos y secuencia de resolución.
 
@@ -59,6 +59,7 @@ Casos sobre el orden de resolución, timing de efectos y secuencia de resolució
 45. [[Madam Mim - Resourceful Trickster y las gotas usadas antes de entrar]]
 46. [[Thomas O'Malley - Savvy Vagabond, revelaciones y costes empatados]]
 47. [[Dodge! y Mickey - de quién es el próximo turno|Dodge! y Mickey - de quién es el próximo turno.md]] — «Tu próximo turno» remite a quien generó el efecto, también sobre un personaje rival.
+48. [Raging Storm y dos Donald Duck - Flustered Sorcerer](<11.0. Timing y Resolución/Raging Storm y dos Donald Duck - Flustered Sorcerer.md>) — Chequeo de victoria tras el destierro de ambos Donald y resultado de la primera partida en un mejor de tres.
 
 ---
 
@@ -299,7 +300,7 @@ La subsección reúne seis casos desarrollados y una interacción pendiente de a
 
 ---
 
-### 11.8. Correcciones de jugadas (29 casos)
+### 11.8. Correcciones de jugadas (30 casos)
 
 Casos de reglas de torneo y correcciones aplicadas por los Lore Guides durante una partida.
 
@@ -332,6 +333,7 @@ Casos de reglas de torneo y correcciones aplicadas por los Lore Guides durante u
 27. [[Higiene personal, tapetes y vestimenta en torneos|Higiene personal, tapetes y vestimenta en torneos.md]] — Requisitos expresos de limpieza y alcance del consejo de higiene personal.
 28. [[Disparo anunciado y total de lore incorrecto|Disparo anunciado y total de lore incorrecto.md]] — Distingue un disparo reconocido de un error de información que motivó una decisión.
 29. [[Judy Hopps y una carta puesta en la mano sin revelar|Judy Hopps y una carta puesta en la mano sin revelar.md]] — Evalúa el remedio cuando la mano ya se mezcló y hubo una jugada posterior.
+30. [Dos disparos olvidados de Scrooge McDuck - S.H.U.S.H. Agent](<11.8. Correcciones de jugadas/Dos disparos olvidados de Scrooge McDuck - S.H.U.S.H. Agent.md>) — Intervención del Lore Guide, corrección de cada disparo y criterios de Caution o Warning.
 
 ---
 
@@ -398,15 +400,15 @@ Casos de reglas de torneo y correcciones aplicadas por los Lore Guides durante u
 
 | Categoría                        | Casos | % Total |
 | -------------------------------- | ----- | ------- |
-| **11.0 Timing y Resolución** | 47 | 17.3% |
-| **11.2 Zonas y Movimientos** | 29 | 10.7% |
-| **11.3 Costes y Requisitos** | 26 | 9.6% |
-| **11.4 Habilidades** | 40 | 14.8% |
-| **11.5 Keywords** | 24 | 8.9% |
-| **11.6 Interacciones Complejas** | 69 | 25.5% |
+| **11.0 Timing y Resolución** | 48 | 17.6% |
+| **11.2 Zonas y Movimientos** | 29 | 10.6% |
+| **11.3 Costes y Requisitos** | 26 | 9.5% |
+| **11.4 Habilidades** | 40 | 14.7% |
+| **11.5 Keywords** | 24 | 8.8% |
+| **11.6 Interacciones Complejas** | 69 | 25.3% |
 | **11.7 Dudas por desarrollar** | 7 | 2.6% |
-| **11.8 Correcciones de jugadas** | 29 | 10.7% |
-| **TOTAL** | **271** | **100%** |
+| **11.8 Correcciones de jugadas** | 30 | 11.0% |
+| **TOTAL** | **273** | **100%** |
 
 ---
 
@@ -467,6 +469,8 @@ Casos de reglas de torneo y correcciones aplicadas por los Lore Guides durante u
 - **Boost**: [[Boost olvidado al poner carta debajo en torneo]] | [[Fairy Godmother – Magical x2]] | [[Hades - Looking for a Deal sobre personaje con Boost]]
 
 ### Por concepto
+- **Victoria en un mismo chequeo de estado** — [[Raging Storm y dos Donald Duck - Flustered Sorcerer|Qué ocurre al desterrar los dos Donald y cómo cuenta la victoria en Bo3]]
+- **Dos disparos obligatorios olvidados** — [[Dos disparos olvidados de Scrooge McDuck - S.H.U.S.H. Agent|Remedio de torneo y acción correctiva por Backup Plan]]
 - **La misma canción entra dos veces en el descarte**: [[Milo cuenta dos entradas de la misma canción en el descarte|Milo cuenta ambas entradas aunque Max recupere la misma copia]]
 - **Colocación de tintas, mazo y descarte**: [[Colocación del pozo de tinta, el mazo y el descarte|Distribución, orientación y pilas en reglas generales y torneos]]
 - **Buscar en el mazo**: [[Buscar en el mazo y cuándo barajar|Cuándo hay que barajar y qué hacer si solo miras las cartas superiores]]
