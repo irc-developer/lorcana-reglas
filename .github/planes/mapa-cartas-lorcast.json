@@ -3934,6 +3934,20 @@
       "imagen": "https://cards.lorcast.io/card/digital/large/crd_a776c58f579148a7b4e6944fb3d9f12e.avif?1740589388",
       "obtenido": "2027-01-02",
       "estado": "resuelto"
+    },
+    "02. Listado de Cartas/Set 5 - Shimmering Skies.md#Chicha - Dedicated Mother": {
+      "archivo_local": "02. Listado de Cartas/Set 5 - Shimmering Skies.md",
+      "epigrafe": "Chicha - Dedicated Mother",
+      "ficha_verificada": "Chicha - Dedicated Mother",
+      "nombre": "Chicha",
+      "version": "Dedicated Mother",
+      "set": "5",
+      "numero": "146",
+      "idioma": "en",
+      "id": "crd_11d9c25e05f64856ba6814a42133a734",
+      "imagen": "https://cards.lorcast.io/card/digital/large/crd_11d9c25e05f64856ba6814a42133a734.avif?1723917209",
+      "obtenido": "2027-01-02",
+      "estado": "resuelto"
     }
   }
 }

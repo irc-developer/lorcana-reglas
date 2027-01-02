@@ -1,6 +1,6 @@
 # ÍNDICE - Casos de ejemplo y aclaraciones (Carpeta 11)
 
-**Total de casos:** 273 | **Última actualización:** 2 de enero de 2027
+**Total de casos:** 274 | **Última actualización:** 2 de enero de 2027
 
 ---
 
@@ -132,7 +132,7 @@ Casos sobre pago de costes, requisitos y cómo se calculan.
 
 ---
 
-### 11.4. Habilidades (40 casos)
+### 11.4. Habilidades (41 casos)
 
 Casos sobre habilidades estáticas, disparadas y sus efectos.
 
@@ -176,6 +176,7 @@ Casos sobre habilidades estáticas, disparadas y sus efectos.
 38. [[Source of the Vine y responsabilidad de anunciar|Source of the Vine y responsabilidad de anunciar.md]] **(DISCORD 2026)**
 39. [[Jukebox requiere otra canción con el mismo nombre en el descarte]]
 40. [[Baymax y Higitus Figitus - reemplazo parcial y límites por evento]] — Kyle confirma una sola gota con las reglas actuales y anuncia un cambio futuro; rechazo opcional pendiente de aclaración.
+41. [Chicha y la segunda carta al pozo de tinta por Hades](<11.4. Habilidades/Chicha y la segunda carta al pozo de tinta por Hades.md>) — Quién pone la carta a efectos del disparo de Chicha y quién la mueve físicamente.
 
 ---
 
@@ -400,15 +401,15 @@ Casos de reglas de torneo y correcciones aplicadas por los Lore Guides durante u
 
 | Categoría                        | Casos | % Total |
 | -------------------------------- | ----- | ------- |
-| **11.0 Timing y Resolución** | 48 | 17.6% |
+| **11.0 Timing y Resolución** | 48 | 17.5% |
 | **11.2 Zonas y Movimientos** | 29 | 10.6% |
 | **11.3 Costes y Requisitos** | 26 | 9.5% |
-| **11.4 Habilidades** | 40 | 14.7% |
+| **11.4 Habilidades** | 41 | 15.0% |
 | **11.5 Keywords** | 24 | 8.8% |
-| **11.6 Interacciones Complejas** | 69 | 25.3% |
+| **11.6 Interacciones Complejas** | 69 | 25.2% |
 | **11.7 Dudas por desarrollar** | 7 | 2.6% |
-| **11.8 Correcciones de jugadas** | 30 | 11.0% |
-| **TOTAL** | **273** | **100%** |
+| **11.8 Correcciones de jugadas** | 30 | 10.9% |
+| **TOTAL** | **274** | **100%** |
 
 ---
 
@@ -419,6 +420,7 @@ Casos de reglas de torneo y correcciones aplicadas por los Lore Guides durante u
 - **Tod y retirada de daño sin chosen**: [[Tod e I'm Never Not by Your Side - elección pendiente de aclaración|I'm Never Not by Your Side: elección pendiente de aclaración]]
 
 ### Por mecánica de cartas
+- **Chicha y Hades** — [[Chicha y la segunda carta al pozo de tinta por Hades|Atribución de la segunda carta en el pozo de tinta]]
 - **Woody y Buzz Coconut** — [[Woody y Buzz Coconut - descuento, nombres y orden del robo|Descuento y robo antes de entrar; orden con TO INFINITY…]]
 - **Windstorm, Lilo y dos Mérida** — [[Windstorm, Lilo y dos Mérida - infligir y recibir daño|¿La acción inflige daño aunque Lilo no lo reciba? Interpretaciones no confirmadas oficialmente]]
 - **Isabela y Luisa Madrigal** — [[Mover daño no es retirar daño|Dos retiradas de daño generan dos disparos de Do No Wrong]]
